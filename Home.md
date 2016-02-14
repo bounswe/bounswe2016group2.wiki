@@ -8,7 +8,7 @@
 
 ### Cmpe 352 Meeting Notes
 
-## Group Members
+## [Group Members](https://github.com/bounswe/bounswe2016group2/wiki/Group-Members)
 
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
 * [Gözde Berk](https://github.com/bounswe/bounswe2016group2/wiki/YiGözde-Berk)
