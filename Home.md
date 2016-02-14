@@ -1,5 +1,5 @@
 Welcome to the bounswe2016group2's wiki! 
-# **Boun SWE 2016 Cmpe352 Group 2**
+# **Boun SWE 2016 Cmpe352 Group #2**
 
 ## Project Name
 
