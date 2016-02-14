@@ -1,4 +1,4 @@
-# **Bogazici University SWE Group 2 2016**
+# **Bogazici University SWE Group #2 2016**
 
 ## Project Name
 
@@ -6,7 +6,7 @@
 
 ## Meeting Notes
 
-### Cmpe 352 Meetings
+### Cmpe 352 Meeting Notes
 
 ## Group Members
 
