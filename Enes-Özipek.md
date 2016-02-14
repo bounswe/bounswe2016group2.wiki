@@ -2,6 +2,6 @@
 
 *  I'm an undergraduate student at CmpE in Boğaziçi University  .
 *  I've experience of programming in Java , C++ . 
-*  I also conducted web(mvc) projects by using .Net.  
+*  I've also conducted web(mvc) projects by using .Net.  
 *  Besides I'm interested in mobile programming.
 
