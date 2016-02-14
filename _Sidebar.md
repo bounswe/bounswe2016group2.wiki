@@ -6,7 +6,7 @@
 
 ## Meeting Notes
 
-### Cmpe 352 Meetings
+### Cmpe 352 Meeting Notes
 
 ## Group Members
 
