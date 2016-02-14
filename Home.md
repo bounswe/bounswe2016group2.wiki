@@ -10,11 +10,11 @@
 
 ## Group Members
 
-* Yiğit Özgümüş
-* Gözde Berk
-* Erkam Uyanık
-* Enes Özipek
-* Kağan Sarı
-* Arda Yörük
-* Osman Aka
-* Orhan Akısü
+* [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
+* [Gözde Berk](https://github.com/bounswe/bounswe2016group2/wiki/YiGözde-Berk)
+* [Erkam Uyanık](https://github.com/bounswe/bounswe2016group2/wiki/Erkam-Uyanık)
+* [Enes Özipek](https://github.com/bounswe/bounswe2016group2/wiki/Enes-Özipek)
+* [Kağan Sarı](https://github.com/bounswe/bounswe2016group2/wiki/Kağan-Sarı)
+* [Arda Yörük](https://github.com/bounswe/bounswe2016group2/wiki/Arda-Yörük)
+* [Osman Aka](https://github.com/bounswe/bounswe2016group2/wiki/Osman-Aka)
+* [Orhan Akısü](https://github.com/bounswe/bounswe2016group2/wiki/Orhan-Akısü)
