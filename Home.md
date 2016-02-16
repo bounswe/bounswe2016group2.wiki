@@ -22,3 +22,4 @@ Welcome to the bounswe2016group2's wiki!
 
 ## Documentation
 
+* [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)
