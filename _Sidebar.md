@@ -21,6 +21,11 @@
 * [Osman Aka](https://github.com/bounswe/bounswe2016group2/wiki/Osman-Aka)
 * [Orhan Akısü](https://github.com/bounswe/bounswe2016group2/wiki/Orhan-Akısü)
 
+
+## Customized Labels
+
+* [Labels with their explanations](https://github.com/bounswe/bounswe2016group2/wiki/Labeling-System)
+
 ## Documentation
 
 * [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)
