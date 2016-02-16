@@ -20,3 +20,5 @@
 * [Orhan Akısü](https://github.com/bounswe/bounswe2016group2/wiki/Orhan-Akısü)
 
 ## Documentation
+
+* [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)
