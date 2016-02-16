@@ -8,6 +8,8 @@
 
 ### Cmpe 352 Meeting Notes
 
+* [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-1---16.02.2016)
+
 ## Group Members
 
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
