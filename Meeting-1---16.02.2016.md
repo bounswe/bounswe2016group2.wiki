@@ -4,9 +4,9 @@
 
 Since our meeting time was scheduled a little bit late, we shared some parts of the assignment through our whatsapp group.
 
-* We partially created our wiki page
-* Kagan Sari created issues for all team members for their profile pages
-* we tried two systems until the meeting to choose a general communication platform ( trello and slack)
+* We partially created our wiki page.
+* Kagan Sari created issues for all team members for their profile pages.
+* we tried two systems until the meeting to choose a general communication platform ( trello and slack).
 
 ## Meeting Details
 
