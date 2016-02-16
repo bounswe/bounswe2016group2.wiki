@@ -10,10 +10,10 @@ Since our meeting time was scheduled a little bit late, we shared some parts of 
 
 ## Meeting Details
 
-| Time | 17:00 - 17:50 |
+| Meeting Time | 17:00 - 17:50 |
 |------|---------------|
 | Location| Teras Kantin, South Campus|
-
+| Note Taker| Yiğit Özgümüş |
 #### Attendees
 
 * Gözde Berk
