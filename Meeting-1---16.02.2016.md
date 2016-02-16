@@ -48,6 +48,6 @@ Since our meeting time was scheduled a little bit late, we shared some parts of 
 ## Conclusion
 
 * We determined the weekly meeting hour as 6 PM Thursdays.
-* Issues for the current assignment is created.
+* Issues for the current assignment are created.
 * The other members of the team will be informed about the current progress.
  
