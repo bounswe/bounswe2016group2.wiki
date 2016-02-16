@@ -1,6 +1,8 @@
 Welcome to the bounswe2016group2's wiki! 
 
-This repository is for the Cmpe 352 Group Project. You can check our [Trello Board](https://trello.com/b/UDiZdrfz) for Group logistics and [Google Drive](https://drive.google.com/folder/d/0B8fLne39RMUfTmFtQVdGNmkwVGc/edit) folder for current progress.
+This repository is for the Cmpe 352 Group Project. You can check our [Trello Board](https://trello.com/b/UDiZdrfz) for Group logistics.
+<!--- and [Google Drive](https://drive.google.com/folder/d/0B8fLne39RMUfTmFtQVdGNmkwVGc/edit) folder for current progress.
+-->
 
 # **Bogazici University SWE Group #2 2016**
 
