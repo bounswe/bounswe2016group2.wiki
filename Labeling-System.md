@@ -4,7 +4,7 @@ _Labels are a great way to organize different types of issues. Therefore , custo
 ***
 * **bug**: is for indicating bugs detected in the project.
 * **documentation**: is for indicating the changes made in wiki.
-* **duplicate**: is for indicating potential dublicate for an issue.
+* **duplicate**: is for indicating potential dublication of an issue.
 * **enhancement**: is for indicating any improvements made in any part of the project.
 * **help-wanted**: is for indicating that there is a need for an issue.
 * **invalid**: is for indicating that the issue is no more valid.
