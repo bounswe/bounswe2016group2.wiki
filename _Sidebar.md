@@ -13,7 +13,7 @@
 ## Group Members
 
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
-* [Gözde Berk](https://github.com/bounswe/bounswe2016group2/wiki/YiGözde-Berk)
+* [Gözde Berk](https://github.com/bounswe/bounswe2016group2/wiki/Gözde-Berk)
 * [Erkam Uyanık](https://github.com/bounswe/bounswe2016group2/wiki/Erkam-Uyanık)
 * [Enes Özipek](https://github.com/bounswe/bounswe2016group2/wiki/Enes-Özipek)
 * [Kağan Sarı](https://github.com/bounswe/bounswe2016group2/wiki/Kağan-Sarı)
