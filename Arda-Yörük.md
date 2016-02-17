@@ -4,5 +4,5 @@ My name is Arda Yörük. I am a junior computer engineering student in Bogazici 
 ## Contact Info
 
 * ardayorukk@gmail.com
-* Linkedin Profile (https://www.linkedin.com/in/arda-y%C3%B6r%C3%BCk-83a5aa7a?trk=nav_responsive_tab_profile)
+* [Linkedin Profile] (https://www.linkedin.com/in/arda-y%C3%B6r%C3%BCk-83a5aa7a?trk=nav_responsive_tab_profile)
 * +905362061803
