@@ -56,5 +56,4 @@ In V-Model, software is tested at each stage before that stage finishes in other
 * **Big Bang Model**  
 This model is the simplest model in its form which contains little planning, lots of programming and lots of funds. This model is better for learning and experimenting other than large projects.
 
-References:   
-http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm
+[Reference](http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm)  
