@@ -29,3 +29,4 @@
 ## Documentation
 
 * [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)
+* [The Five Dysfunctions of a Team by Patrick Lencioni](https://github.com/bounswe/bounswe2016group2/wiki/The-Five-Dysfunctions-of-a-Team)
