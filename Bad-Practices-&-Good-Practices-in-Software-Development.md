@@ -1,6 +1,6 @@
 ### Success or Failure   
-Most software projects fail but there are also successes. To be successful rather than fail, software developers should place importance on practices. 
-This is an outline of bad practices & good practices.
+Most software projects fail but there are also successes. To be successful rather than fail, software developers should place importance on practices. Bad practices stem from the incomplete good practices. In other words, best practices address the root causes of poor software development.   
+Here is an outline of bad practices & good practices.
 
 # Bad Practices (Root Causes)   
 * Ambiguous communication   
@@ -9,8 +9,6 @@ This is an outline of bad practices & good practices.
 * Insufficient requirements management   
 * Undetected inconsistencies among requirements, designs and implementations   
 * Brittle architecture   
-
-Bad practices stem from the incomplete good practices. In other words, best practices address the root causes of poor software development which is bad practices.
 
 # Good Practices (Best Practices)   
 * Develop iteratively   
