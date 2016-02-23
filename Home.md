@@ -35,6 +35,4 @@ This repository is for the Cmpe 352 Group Project. You can check our [Trello Boa
 ## Documentation
 
 * [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)   
-* [The Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group2/wiki/The-Five-Dysfunctions-of-a-Team)   
-* [Bad Practices & Good Practices in Software Development](https://github.com/bounswe/bounswe2016group2/wiki/Bad-Practices-&-Good-Practices-in-Software-Development)   
-* [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group2/wiki/Software-Development-Life-Cycle)
+* [Homework 2 Materials](https://github.com/bounswe/bounswe2016group2/wiki/Homework-2-Materials)
