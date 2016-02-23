@@ -16,7 +16,7 @@ _Lencioni lists dysfunctions of a team  at 5 basic points._
 
    **4-) Avoidance of Accountability**
 
-     If there are people who avoid taking responsibility in your foundation, you may think of taking necessary precautions.
+     If there are people who avoid taking responsibility in your foundation, you should think of taking necessary precautions.
      
    **5-) Inattention to Results**
 
