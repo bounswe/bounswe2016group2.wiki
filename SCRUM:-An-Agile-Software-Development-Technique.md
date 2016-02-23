@@ -62,7 +62,7 @@ Data of the Burndown Charts are usually discussed in the **Daily Scrum Meetings*
 
 ### Resources and References
 
-* The Graph is created with [Gravizo tools](http://www.gravizo.com)
+* The Graph is created with [Gravizo](http://www.gravizo.com)
 * [Scrum in Under 10 Minutes](https://www.youtube.com/watch?v=XU0llRltyFM)
 * [Scrum Allience](https://www.scrumalliance.org/why-scrum)
 * [What is Scrum ?]( https://www.scrum.org/Resources/What-is-Scrum)
