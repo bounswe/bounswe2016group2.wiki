@@ -29,5 +29,7 @@
 
 ## Documentation
 
-* [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)
-* [The Five Dysfunctions of a Team by Patrick Lencioni](https://github.com/bounswe/bounswe2016group2/wiki/The-Five-Dysfunctions-of-a-Team)
+* [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)   
+* [The Five Dysfunctions of a Team by Patrick Lencioni](https://github.com/bounswe/bounswe2016group2/wiki/The-Five-Dysfunctions-of-a-Team)   
+* [Bad Practices & Good Practices in Software Development](https://github.com/bounswe/bounswe2016group2/wiki/Bad-Practices-&-Good-Practices-in-Software-Development)  
+* [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group2/wiki/Software-Development-Life-Cycle)   
