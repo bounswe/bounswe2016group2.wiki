@@ -41,19 +41,19 @@ This phase contains archiving data and required software components, closing dow
 # Software Development Paradigm   
 The software development paradigm consists of tools, methods, procedures and also defines SDLC to help developers to choose a strategy. Some of them are listed below.
 
-* Waterfall Model   
+* _Waterfall Model_   
 In Waterfall model, stages are done one by one sequentially. When a step finishes, the other step starts and there is no turnaround. Therefore, every step should be finished without a potential issue which is perfect for developers who already designed similar software before.
 
-* Iterative Model   
+* _Iterative Model_   
 In this model, on every next iteration, more features and modules are designed, coded, tested and added to the software in other words, every cycle produces complete software but more comprehensive than the previous one.
 
-* Spiral Model   
+* _Spiral Model_   
 Spiral model is a combination of both, iterative model and one of the SDLC model. 
 
-* V – model   
+* _V – model_   
 In V-Model, software is tested at each stage before that stage finishes in other words in a reverse way which requires parallel verification and validation.
 
-* Big Bang Model  
+* _Big Bang Model_  
 This model is the simplest model in its form which contains little planning, lots of programming and lots of funds. This model is better for learning and experimenting other than large projects.
 
 References:   
