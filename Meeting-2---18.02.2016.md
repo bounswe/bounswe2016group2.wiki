@@ -30,6 +30,6 @@
 
 |Person | Action Item| Deadline|
 |-------|------------|---------|
-| Everyone | will open his/her own issues for HW2 and add a description for other members | 23.02.2016 |
-| Everyone |Homework videos will be watched and reactions will be written.| 23.02.2016 |
-|Erkam Uyanık | README will contain wiki link | 23.02.2016 |
+| Everyone | will open his/her own issues for HW2 and add a description for other members | until 15:00 PM 24.02.2016 |
+| Everyone |Homework videos will be watched and reactions will be written.| until 15:00 PM 24.02.2016 |
+|Erkam Uyanık | README will contain wiki link | until 15:00 PM 24.02.2016 |
