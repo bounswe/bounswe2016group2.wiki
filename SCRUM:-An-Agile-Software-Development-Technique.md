@@ -60,10 +60,10 @@ After Creating **Release Backlog** from the Product Backlog, team prioritizes th
 
 Data of the Burndown Charts are usually discussed in the **Daily Scrum Meetings**. In these meetings, each team members gives status update about their tasks related to sprints and seek advice or consult from other team members about the obstacles or difficulties they encounter if there are any. 
 
-### Resources
+### Resources and References
 
+* The Graph is created with [Gravizo tools](http://www.gravizo.com)
 * [Scrum in Under 10 Minutes](https://www.youtube.com/watch?v=XU0llRltyFM)
 * [Scrum Allience](https://www.scrumalliance.org/why-scrum)
 * [What is Scrum ?]( https://www.scrum.org/Resources/What-is-Scrum)
 * [WHAT IS AGILE? WHAT IS SCRUM?](https://www.cprime.com/resources/what-is-agile-what-is-scrum/)
-* [Gravizo tools](http://www.gravizo.com)
