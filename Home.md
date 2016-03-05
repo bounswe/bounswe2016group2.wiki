@@ -16,7 +16,7 @@ This repository is for the Cmpe 352 Group Project. You can check our [Trello Boa
 
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-1---16.02.2016)
 * [Meeting 2 - 18.02.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-2---18.02.2016)
-* [Meeting 3 - 3.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-2---3.3.2016)
+* [Meeting 3 - 3.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-3---3.3.2016)
 
 ## Group Members
 
