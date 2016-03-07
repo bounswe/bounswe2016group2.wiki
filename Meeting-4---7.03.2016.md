@@ -20,7 +20,8 @@
 * Enes Hecan ( absent )
 
 A little photo from our meeting
-<img src="https://mmi479.whatsapp.net/d/N2TnqsR4WHkS0RpNSyFhVFbdtck/AlxT0LOgyPWwJcQ1vUOpDv1BJ033bylzmnqDyEN9GOZw.jpg" height="600" width="800">
+
+<img src="https://mmi479.whatsapp.net/d/N2TnqsR4WHkS0RpNSyFhVFbdtck/AlxT0LOgyPWwJcQ1vUOpDv1BJ033bylzmnqDyEN9GOZw.jpg" height="480" width="640">
 
 ## Minutes of the Meeting
 
