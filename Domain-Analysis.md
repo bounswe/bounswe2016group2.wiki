@@ -59,7 +59,6 @@ Is an IOS application which helps users to find best menu items to go along with
 * It is not a free app.
 
 ![ScreenShots](http://a4.mzstatic.com/us/r30/Purple4/v4/ed/ee/ef/edeeefcf-19aa-f40d-d4a2-fa4a548901fb/screen568x568.jpeg) ![ScreenShots](http://a3.mzstatic.com/us/r30/Purple6/v4/9a/8a/3e/9a8a3e07-80f2-4971-1c09-6b98fa4c4517/screen568x568.jpeg) 
-![ScreenShots](http://a4.mzstatic.com/us/r30/Purple/v4/60/17/2f/60172f9d-df4c-3e0f-18b7-9b1a8d9118b0/screen568x568.jpeg)
 
 
 ## Why ours is better
