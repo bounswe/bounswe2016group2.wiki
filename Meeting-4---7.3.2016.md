@@ -4,7 +4,7 @@
 
 | Meeting Time | 18:00-19:10 |
 |--------------|-------------|
-| Location | Computer Engineering Building, B2|
+| Location | Computer Engineering Building, B3|
 | Note Taker | Yiğit Özgümüş |
 
 #### Attendees
