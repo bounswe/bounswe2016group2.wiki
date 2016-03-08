@@ -1,4 +1,4 @@
-## What does Theme mean ?
+## What does Theme-Feauture mean ?
 
 
 **When we are talking about user stories , there is also a term that people use commonly , that is “theme”**.  _A theme is a collection of related user stories_ **Mike Cohn stated in his book**. 
