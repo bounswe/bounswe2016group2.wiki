@@ -1,5 +1,7 @@
 #Know What You Eat
  
+<img src="http://sites.psu.edu/kmcauleynutr360/wp-content/uploads/sites/39811/2016/01/eatright.jpg" width="500">
+
 There are many food serving outlets around us. Some serve to large number of people such as the university cafeterias and canteens. Others are various restaurants. Many people eat their meals at one of these places while not very aware of what they eat, that is how healthy it is, how many calories they take, what is the amount of protein they consume and such. With this project, we will try to let our users know the answers of these questions while also providing a detailed directory based on consumption preferences of users, popularity of servers, and many different filtering options. _Our goal is to serve people to learn more about what they eat in terms of macro and micro nutrients._
  
 ***
@@ -15,3 +17,8 @@ Servers can also benefit from comments and reactions to improve their service qu
 Semantic tags will be used to facilitate semantic search and recommendations. Web annotation model must to be used for annotation for tagging.
 
 The application must have a web and a mobile client, preferably Android. Localization must be handled for alternative languages.
+
+***
+
+### Resources
+* http://sites.psu.edu/kmcauleynutr360/2016/01/21/nutrition/
