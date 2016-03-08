@@ -1,6 +1,7 @@
 # Bogazici University SWE Group #2 2016
 
 ## Know What You Eat
+***
 ## Project Materials
 
 * [Project Description](https://github.com/bounswe/bounswe2016group2/wiki/Project-Description)
