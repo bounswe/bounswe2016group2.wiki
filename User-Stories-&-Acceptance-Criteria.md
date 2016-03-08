@@ -6,6 +6,19 @@
    
 * As an owner, I want agree and disagree buttons for the comments so that they will be more accurate.   
  * _AC: All of the users except the owners is able to agree and disagree by using agree and disagree buttons._   
+      
+* As a food server, I want to have stats report weekly so that I can track my sharings.   
+ * _AC: Stats report page must have clicking, commenting, sharing, and picture sharing ratio cart._   
+   
+* As a restaurant manager, I want the ability to add tags to my menus in order to easy finding when some users search something which related my menus.   
+ * _AC: Restaurant owners could add tags by themselves._   
+ * _AC: There must be check mechanism for the tags that are logical or not by AI or web site administration._    
+    
+* As the owner of a catering company, I want to see the statistics about the mass I cater, like which foods most people never eat, which ones most of them would like to see in their meal, so I can please the majority as much as possible.       
+    
+* As a food provider, I want to receive feedback when user comments are negative so that we can inquire the problem.    
+ * _AC: Restaurant owners shall be notified for negative comments and reply accordingly._   
+
 
 ### USER STORIES FOR CONSUMERS
 * As a vegan college student, I want to find nearby restaurants that provide vegan meals in my campus area.   
@@ -93,3 +106,82 @@
     
 * As a social person, I want to choose a restaurant for a meeting in a way that all of my friends will be able to choose according to their personal preferences in their profile.   
  * _AC: Other users’ preferences can be added to the search criteria by adding the users from the drop down list._   
+   
+* Since I have multiple food allergies, I want to exclude certain ingredients from my search result.   
+ * _AC: Every ingredient must be in filtering menu._   
+   
+* Since I want to make my decision quickly, I want to be able to sort foods of a place according to their ratings or popularity.   
+ * _AC: Every user shall have chance to rate menus._
+ * _AC: Filtering according to rates and popularity._    
+    
+* As a social person, I want to see profiles of my friends, follow them in order to see their new activities.   
+ * _AC: Following system must be for every user as in twitter._   
+ * _AC: Notifications must come to user’s main page._    
+    
+* As I value my friends’ opinions, I want to filter search results to involve only the places and foods which are rated or tried from people I follow.   
+ * _AC: There shall be filtering choice at search for only show results according to user’s friends._   
+   
+* Since I prefer different cuisines on different days, I want to filter results according to their cuisine, e.g Indian food, Thai food.    
+ * _AC: There shall be cuisine filter._   
+    
+* I want to create personalized lists for foods/places for easily accessing them later/sharing the lists.   
+ * _AC: There shall be personal restaurant or food list at user profile._      
+ * _AC: User shall have a chance to share their personal list._   
+   
+* Since I am given meal card from my office, I want to know at which places I can pay with that meal card & I want to filter results to only involve those places.   
+ * _AC: There shall be filtering choice as payment options._    
+    
+* As a regular user, I want to have a “ratings” page so that I can view food servers and foods that I have rated before.    
+ * _AC: There must be a link for user’s self-rating page at user’s profile page._    
+    
+* As a regular user, I want to be able to save my searching criteria so that I can make a search fast.    
+ * _AC: There shall be a recent search list after clicking the search button and at least last three search must be listed._    
+    
+* As a regular user, I want to make a search filtered in detail so that I can pinpoint food servers/foods specifically.    
+    
+* As a user, I want to have a separate and sharable favorite page so that everybody can benefit from others’ experiences.     
+    
+* As a person having celiac, I want to be able to see which restaurants/servers have gluten-free foods for me so that I can choose right places.    
+ * _AC: There must be filtering option as some illnesses and mainstream preferences._   
+    
+* As an active facebook user house woman, I want to share my comments to food, menus, restaurant etc. on facebook.    
+ * _AC: Comments shall be also shareable at other social platforms._
+ * _AC: Integration with other platforms shall be done.    
+    
+* As a university student, I want to follow people who I trusted because of early posts so I want the ability to see their profile history.    
+ * _AC: Profile history page shall be visible for users who are logged in._     
+     
+* As a not risk lover officer, I want to see pictures which other people shared.     
+ * _AC: Pictures must be lower than 3 megabytes not to exhaust server._    
+ * _AC: Png and jpeg format is supported._     
+     
+* As a hard decider graphic artist, I want to see the most up voted comment at top for decide quickly.       
+    
+* As a hard lover businessman, I want the ability to add comments for foods.     
+ * _AC: All users who are logged in shall comment._    
+     
+* As a thyme hater, I want the ability to check if there are thyme in food.    
+     
+* As a vegan university student, I want the ability to check nearest restaurant which have vegan menus.    
+ * _AC: Vegan is added to the labels._   
+     
+* As a starter gym user, I want the ability to sort menus at restaurant by total amount of calories.    
+ * _AC: Filtering according to calories._    
+    
+* As a diabetes interrail tripper, I want the ability to learn sugar level of menus at restaurant which I have come first time.    
+ * _AC: Each food is added only with its sugar level._    
+    
+* As a college student, I want to see the most rated foods people recommend on my mobile-phone when I enter a restaurant for the first time, so I can decide what I will eat easily.    
+ * _AC: Rating page must be visible at mobile platform._    
+     
+* As a middle-aged woman working in a plaza in Levent, I want to get recommendations for foods and restaurants based on searches and comments I did previously.    
+    
+* As an obese college student, I want to see the nutritive values of foods I eat in restaurants or school cafeteria, so I can keep up with my nutritionist's advices.    
+      
+* As a Chinese student studying in İstanbul, I’d like to find Chinese restaurants.     
+ * _AC:There must be filtering in terms of cousines._    
+    
+* As a gym rat, I’d like to enter my preferences based on my lifestyle so that I can see relevant suggested restaurants on my home page next times.   
+ * _AC: There must be AI for suggesting foods and restaurant due to user’s preferences._     
+    
+* As a user, I’d like to see pictures of meals with their real-life sizes. It shouldn’t be deceptive. There can also be some information about meals’ weight in grams.    
