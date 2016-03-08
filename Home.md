@@ -6,7 +6,7 @@ This repository is for the Cmpe 352 Group Project. You can check our [Trello Boa
 
 # **Bogazici University SWE Group #2 2016**
 
-## Project Name
+## **Know What You Eat**
 
 ## Project Materials
 
