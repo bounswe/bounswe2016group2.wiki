@@ -43,7 +43,7 @@ _AC: Notification for the new server is enabled or disabled from user preference
 * As an elder person, I want also to know if food is soft or not since I can't chew hard ones.   
 * As a person having avitaminosis, I want to see the amount of micronutrients in my food.   
 _AC: Micronutrient values is seen in the food details._   
-Search can be done based on these values.
+_AC: Search can be done based on these values._
 * As a person doing Dukan diet, I want to know the macronutrient values of the food so that I won’t eat carbohydrate.   
 _AC: Macronutrient values is seen in the food details._    
 _AC: Search can be done based on these values._    
@@ -56,7 +56,7 @@ _AC: Verify that organic label is added._
 * As a gourmet, I want to go to the restaurants with michelin stars.   
 * As a student, price performance is really important for me. That’s why, I want to see the ratio of price of the food to its rating.   
 _AC: Verify that there is a rating for price and performance individually._    
-_AC: Foods can be sorted accordingly.   
+_AC: Foods can be sorted accordingly._      
 * As a promoter, I want to see the rating of the restaurant environment so that I will arrange activities accordingly.   
 * As a typical user, I want to find the nearest restaurants that fits me and see the locations on the map.   
 * As a student, I want to be notified if there is a special offer.   
