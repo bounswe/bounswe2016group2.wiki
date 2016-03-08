@@ -27,7 +27,7 @@ _Let’s say I write a group of stories about monthly reporting that all have to
 * Ratings of price, speed, taste, hygiene
 * Information about restaurants’ and chefs’ popularity and background
 * Sorting restaurants by their themes
-* Multi-user interaction availability for events
+* Multi-user interaction availability for user events
  
 
 
