@@ -8,7 +8,7 @@
 
 ***
 
-### Sedat Marulcu
+### Sedat Milano
 
 <img src="http://www.vedatmilor.com/wp-content/uploads/2014/09/1409529600-7f534a19b1e31bffff9037218fee2f27-600x600.jpg" height="250" width="250">
 
