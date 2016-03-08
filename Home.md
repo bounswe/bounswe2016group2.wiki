@@ -8,6 +8,8 @@ This repository is for the Cmpe 352 Group Project. You can check our [Trello Boa
 
 ## **Know What You Eat**
 
+You can find the description of the project through [here](https://github.com/bounswe/bounswe2016group2/wiki/Project-Description). You can find the other materials under the **Project Materials** section.
+
 ## Project Materials
 
 * [Project Description](https://github.com/bounswe/bounswe2016group2/wiki/Project-Description)
