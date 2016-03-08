@@ -1,11 +1,12 @@
-                                       **What does Theme mean ?**
+## What does Theme mean ?
+
 
 **When we are talking about user stories , there is also a term that people use commonly , that is “theme”**.  _A theme is a collection of related user stories_ **Mike Cohn stated in his book**. 
 **And the following example he gives makes the term clear.**
 _Let’s say I write a group of stories about monthly reporting that all have to do with formatting. By giving those stories a theme, let’s say “Monthly Report Formatting” we put a virtual (and sometimes literal) rubber band around the stories and can refer to them as a group._
 
 ***
-                              List  of  Features
+## List  of  Features
 
 * User comments and recommendations
 * Being able to rate those comments.
