@@ -8,7 +8,13 @@ This repository is for the Cmpe 352 Group Project. You can check our [Trello Boa
 
 ## Project Name
 
-## Project Description
+## Project Materials
+
+* [Project Description](https://github.com/bounswe/bounswe2016group2/wiki/Project-Description)
+* [Themes/Features](https://github.com/bounswe/bounswe2016group2/wiki/Themes,-Features)
+* [User Stories](https://github.com/bounswe/bounswe2016group2/wiki/User-Stories)
+* [Personas](https://github.com/bounswe/bounswe2016group2/wiki/Personas)
+* [Domain Analysis](https://github.com/bounswe/bounswe2016group2/wiki/Domain-Analysis)
 
 ## Meeting Notes
 
