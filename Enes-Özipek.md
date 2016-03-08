@@ -7,5 +7,7 @@
 
 **Contact**
 
-enesozipek05@gmail.com
+enesozipek05[at]gmail[dot]com
+
+[My Linkedin Account](https://tr.linkedin.com/in/enesozipek)
 
