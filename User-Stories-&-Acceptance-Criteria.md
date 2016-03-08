@@ -142,7 +142,7 @@
 * As a user, I want to have a separate and sharable favorite page so that everybody can benefit from others’ experiences.     
     
 * As a person having celiac, I want to be able to see which restaurants/servers have gluten-free foods for me so that I can choose right places.    
- * _AC: There must be filtering option as some illnesses and mainstream preferences._   
+ * _AC: There must be filtering option for some illnesses and mainstream preferences._   
     
 * As an active facebook user house woman, I want to share my comments to food, menus, restaurant etc. on facebook.    
  * _AC: Comments shall be also shareable at other social platforms._
