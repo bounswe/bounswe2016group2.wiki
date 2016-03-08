@@ -30,7 +30,7 @@ A common user of this website may find dietitian-recommended Healthy Dining menu
 * Doesn't display nearby restaurants on a map.
 
 ### Note: 
-Since the website doesn't allow users from out of USA to become a member of the website, detailed analysis for member profiles couldn't be done.
+Since the website doesn't allow users from out of USA to become a member, detailed analysis for member profiles couldn't be done.
 
 ## 2. [FastFoodCheck](https://itunes.apple.com/tr/app/fast-food-calories-counter/id425884815?l=tr&mt=8)
 
