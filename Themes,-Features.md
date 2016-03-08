@@ -31,6 +31,9 @@ _Let’s say I write a group of stories about monthly reporting that all have to
  
 
 
+**Resources**
+* [Link1](https://www.scrumalliance.org/community/spotlight/mike-cohn/march-2014/agile-user-stories-epics-and-themes)
+
 
 
 ***
