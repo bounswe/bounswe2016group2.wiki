@@ -15,7 +15,7 @@ A common user of this website may find dietitian-recommended Healthy Dining menu
 * Enables users to make a filtered search for restaurants.
 * Allows users to follow each other.
 * Informs users about latest news, coupons, recipes & special offers posted by restaurants.
-* Suggests users recipes/foods.
+* Suggests recipes/foods to users.
 * Enables users to make search according to their localization.
 * Free to use.
 
