@@ -34,7 +34,6 @@
 | Gözde Berk, Enes Özipek | Preparation of the System Requirements | until 23:59 PM 15.03.2016 sharp |
 | Arda Yörük | Creating Background and Glossary for the Requirements|  until 23:59 PM 15.03.2016 sharp |
 | Osman Aka| Preparation of the Communication Plan | until 23:59 PM 15.03.2016 sharp |
-| Mustafa Özen| Preparation of the Responsibility Assignment Matrix | until 23:59 PM 15.03.2016 sharp |
-| Kağan Sarı| Preparation of the Software Development Project Plan | until 23:59 PM 15.03.2016 sharp |
-
+| Mustafa Özen| Preparation of the Software Development Project Plan | until 23:59 PM 15.03.2016 sharp |
+| Kağan Sarı| Preparation of the Responsibility Assignment Matrix | until 23:59 PM 15.03.2016 sharp |
 
