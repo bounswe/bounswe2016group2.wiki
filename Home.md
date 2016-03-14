@@ -26,6 +26,7 @@ You can find the description of the project through [here](https://github.com/bo
 * [Meeting 2 - 18.02.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-2---18.02.2016)
 * [Meeting 3 - 3.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-3---3.3.2016)
 * [Meeting 4 - 7.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-4---7.3.2016)
+* [Meeting 5 - 11.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-5---11.3.2016)
 
 ## Group Members
 
@@ -37,7 +38,6 @@ You can find the description of the project through [here](https://github.com/bo
 * [Arda Yörük](https://github.com/bounswe/bounswe2016group2/wiki/Arda-Yörük)
 * [Osman Aka](https://github.com/bounswe/bounswe2016group2/wiki/Osman-Aka)
 * [Mustafa Özen](https://github.com/bounswe/bounswe2016group2/wiki/Mustafa-Özen)
-* [Enes Hecan](https://github.com/bounswe/bounswe2016group2/wiki/Enes-Hecan)
 
 ## Customized Labels
 
