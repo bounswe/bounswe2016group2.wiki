@@ -4,12 +4,12 @@ This project aims to serve people to learn more about what they eat in terms of 
 
 ### Background
 
-The main purpose of this application is ordering foods with exclusive information about the ingredients considering personal preferences and reliability standards with a wide interconnection availability between consumer and provider sides with all its openness to social media. 
-This application  will enable food servers to create a profile and description of the food they serve as well as individual users being able to create a profile and interact with the servers and the other users by all means. The nutritional properties for the food served will be determined from nutritional information given recipes. There will be basically two types of users: regular users and visitors. Visitors have access only to explore the website whereas regular users (including servers and institutionals) have also access to order foods, follow other users, comment and tag on foods and servers, post media or any other information in their comments, advanced search and filter etc. There will be also user-specific profiles that contains preferences, daily consumptions, history of previous meals and so on..
+The main purpose of this application is presenting foods with exclusive information about the ingredients considering personal preferences and reliability standards with a wide interconnection availability between consumer and provider sides with all its openness to social media. 
+This application  will enable food servers to create a profile and description of the food they serve as well as individual users being able to create a profile and interact with the servers and the other users by all means. The nutritional properties for the food served will be determined from nutritional information given recipes. There will be basically two types of users: regular users and visitors. Visitors have access only to explore the website whereas regular users (including servers and institutionals) have also access to follow other users, comment and tag on foods and servers, post media or any other information in their comments, advanced search and filter etc. There will be also user-specific profiles that contains preferences, daily consumptions, history of previous meals and so on..
 
 ### Glossary Of The Requirements
 
-**Registered User:** Is a person who has an account with privileges such as ordering foods, searching/filtering based on some criterias and is able to comment/tag/share/post his opinions and follow other profiles.
+**Registered User:** Is a person who has an account with privileges such as searching/filtering based on some criterias and is able to comment/tag/share/post his opinions and follow other profiles.
 
 **Visitor:** Is a person who uses the website to explore restaurants and foods.
 
@@ -25,11 +25,11 @@ This application  will enable food servers to create a profile and description o
 
 **User Profile:** Each registered user has a user profile that contains personal preferences, history of orders, favourite foods.
 
-**Stats:** Servers take scheduled statistical reports of how many times of clicking,commenting,sharing occurred.
+**Stats:** Servers take scheduled statistical reports of how many times of clicking, commenting, sharing occurred.
 
 **Popularity:** Based on periodically consumption of foods.
 
-**Semantic Tag:** Used for grouping restaurants and foods on different factors. (i.e. For restaurants, cuisine,diet information. For foods, allergen,diet,organic information.)
+**Semantic Tag:** Used for grouping restaurants and foods on different factors. (i.e. For restaurants, cuisine,diet information. For foods, allergen, diet, organic information.)
 
 **Filter:** Could be either on restaurants or foods. Restauants could be filtered by location and labels. Foods could be filtered by ingredients, cuisine type, regimes, organic or allergenic types. 
 
@@ -39,7 +39,7 @@ This application  will enable food servers to create a profile and description o
 
 **Working hours:** When the restaurants are open.
 
-**Micronutrients:** Nutrients that humans consume in small quantities throughout life such as vitamins
+**Micronutrients:** Nutrients that humans consume in small quantities throughout life such as vitamins.
 
 **Macronutrients:** Chemical elements that humans consume in the largest quantities. Three primary macronutrients are carbohydrate, fat and protein.
 
