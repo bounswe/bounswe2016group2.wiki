@@ -10,6 +10,7 @@ This application  will enable food servers to create a profile and description o
 ### Glossary Of The Requirements
 
 **Registered User:** Is a person who has an account with privileges such as ordering foods, searching/filtering based on some criterias and is able to comment/tag/share/post his opinions and follow other profiles.
+
 **Visitor:** Is a person who uses the website to explore restaurants and foods.
 **Server:** Restaurants, cafeterias, canteens.
 **Comment:** Allows both the user and the server to interact with each other.
