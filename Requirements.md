@@ -70,7 +70,7 @@ This application  will enable food servers to create a profile and description o
     * 1.1.1.2. Visitor shall provide a valid email for their registration.  
   * 1.1.2. Visitors  shall be able to search for foods, registered users, servers.  
     * 1.1.2.1. Visitors shall be able to use semantic tags in their search.  
-  * 1.1.3. Users shall be able to search using semantic tags and filtering.  
+  * 1.1.3. Visitors shall be able to search using semantic tags and filtering.  
 * **1.2. Registered Users**  
   * **1.2.1. Users**  
     * 1.2.1.1. Search  
