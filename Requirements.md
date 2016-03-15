@@ -150,7 +150,19 @@ This application  will enable food servers to create a profile and description o
       * 1.2.2.14.  Restaurant pages shall include a map information which can be interacted with through clicking, i.e Google Maps.   
     
 ###  2. System Requirements    
-* **2.1. Functional Requirements**     
+* **2.1. Functional Requirements**  
+  *  2.1.1 The system shall allow a user to examine the history of his/her consumption.
+  *  2.1.2 The system shall allow a user to select his/her followers and only the followers shall see his/her profile page. 
+  *  2.1.3 The system shall ask the permission of a user if someone wants to follow her/him.
+  *  2.1.4 The system shall remember the choices of the user.(ingredients, meals etc.)
+  *  2.1.5 The system shall warn the user if he or she is about selecting a food which contains some nutrients she does not want
+  *  2.1.6 The system shall notify the user if there is some new food on the system that s/he may like.
+  *  2.1.7 The system shall allow a user to see top foods of a restaurant to which s/he is going.
+  *  2.1.8 The system shall allow a user to sort a list of foods according to some fields which are set beforehand.(Ingredients, calorie etc.)
+  *  2.1.9 The system shall allow a user to rate a food or server in terms of some subcategories which are also set beforehand.
+  *  2.1.10 The system shall allow a user to make comments about the foods and servers with thumb-up and thumb-down buttons.
+  *  2.1.11 The system shall allow a user to share his/her location , comments about foods and servers to share via a social media account.
+  *  2.1.12 The system shall offer some good choices to a user by depending on her/his consumption history.
 * **2.2. Non-Functional Requirements**     
   * 2.2.1. Security   
     * 2.2.1.1. Confidentiality, integrity, availability, accountability, privacy and authenticity shall be provided.   
