@@ -10,6 +10,10 @@
 * [Personas](https://github.com/bounswe/bounswe2016group2/wiki/Personas)
 * [Domain Analysis](https://github.com/bounswe/bounswe2016group2/wiki/Domain-Analysis)
 * [Requirements](https://github.com/bounswe/bounswe2016group2/wiki/Requirements)
+* Initial Plan
+  * [Software Development Project Plan](https://github.com/bounswe/bounswe2016group2/wiki/Software-Development-Project-Plan)
+  * [RAM](https://github.com/bounswe/bounswe2016group2/wiki/Responsibility-Assignment-Matrix-(RAM))
+  * [Communication Plan](https://github.com/bounswe/bounswe2016group2/wiki/Communication-Plan)
 
 ## Meeting Notes
 
