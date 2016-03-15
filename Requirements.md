@@ -64,46 +64,131 @@ This application  will enable food servers to create a profile and description o
 
 
 ###  1. User Requirements    
+* **1.1. Unregistered Users**  
+  * 1.1.1. Visitors shall be able to register to the website through mobile app or website.  
+    * 1.1.1.1. Visitors shall be able to register either as a user or a Server.  
+    * 1.1.1.2. Visitor shall provide a valid email for their registration.  
+  * 1.1.2. Visitors  shall be able to search for foods, registered users, servers.  
+    * 1.1.2.1. Visitors shall be able to use semantic tags in their search.  
+  * 1.1.3. Users shall be able to search using semantic tags and filtering.  
+* **1.2. Registered Users**  
+  * **1.2.1. Users**  
+    * 1.2.1.1. Search  
+      * 1.2.1.1.1 Search shall include filtering option for diet preferences.  
+      * 1.2.1.1.2 Search shall include filtering option for campus delivery.  
+      * 1.2.1.1.3 Search shall include filtering option for servers which deliver to location of the user.  
+      * 1.2.1.1.4 Search shall include filtering option for cuisine types.  
+      * 1.2.1.1.5 Search shall include filtering option for allergenic ingredients.  
+      * 1.2.1.1.6 Search shall include sorting option according to restaurant ratings.  
+      * 1.2.1.1.7 Search shall include sorting option according to alphabetical order.  
+      * 1.2.1.1.8 Search shall include filtering option for payment options.  
+      * 1.2.1.1.9 Search shall include filtering option for working hours.  
+    * 1.2.1.2. Profile of a user shall include a section about her daily calorie consumption.  
+      * 1.2.1.2.1 Calorie consumption shall be calculated through the macronutrients of the consumed foods.  
+    * 1.2.1.3. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
+    * 1.2.1.4. Profile page of signed in users shall have a section for history.  
+      * 1.2.14.1 The history section shall contain consumption history as a subsection.  
+      * 1.2.1.4.2 The history section shall contain comment history as a subsection.  
+      * 1.2.1.4.3 The history section shall contain rating history as a subsection.  
+    * 1.2.1.5. History page of user profiles shall be visible only to followers whom the user give her permission to.  
+    * 1.2.1.6. Registered users shall be able to follow other users and restaurants.  
+    * 1.2.1.7. Users shall be able to get notification about newly opened restaurants.  
+    * 1.2.1.8. Users shall be able to rate on restaurants about tasted foods.  
+      * 1.2.1.8.1. Food taste shall be included into the rating system.  
+      * 1.2.1.8.2. Restaurant hygiene shall be included into the rating system.  
+      * 1.2.1.8.3. Service quality shall be included into the rating system.  
+      * 1.2.1.8.4.  Service speed shall be included into the rating system.  
+      * 1.2.1.8.5.  Atmosphere of the restaurant shall be included into the rating system.  
+    * 1.2.1.9. Users shall be able to add foods to their “Favorite List”.  
+    * 1.2.1.10. Users shall be able to create new lists.  
+      * 1.2.1.10.1. The list shall either consists of foods or restaurants.  
+    * 1.2.1.11 Users shall be able to save searching criteria.  
+      * 1.2.1.11.1. The saved criterion shall be reached through a button on search page.  
+    * 1.2.1.12. The last search criterion shall be kept for the next.   
+    * 1.2.1.13. Users shall be able to share certain content to social media.  
+      * 1.2.1.13.1. User shall be able to share her profile.  
+      * 1.2.1.13.2. User shall be able to share the restaurant page.  
+      * 1.2.1.13.3. User shall be able to share the food page.  
+      * 1.2.1.13..4. User shall be able to share her comments.  
+      * 1.2.1.13..5. User shall be able to share her lists.  
+    * 1.2.1.14. Users shall be able to upload images to their comments.  
+      * 1.2.1.14.1. Image size shall be less than 3 MB.  
+      * 1.2.1.14.2. Image format shall be JPG or PNG.  
+
+  * **1.2.2. Servers**  
+    * 1.2.2.1 Comments made on servers and foods shall have a rating functionality for positive or negative feedback.  
+      * 1.2.2.1.1 Comments section shall be sorted according to difference between positive and negative feedbacks.  
+    * 1.2.2.2 Servers shall be notified periodically about user feedback on their ***   
+    * 1.2.2.3 Servers shall be able to reply on comments on their restaurant and meals.  
+    * 1.2.2.4. Analysis reports shall be sent to servers periodically.  
+      * 1.2.2.4.1 The period shall be weekly, biweekly, or monthly.  
+      * 1.2.2.4.2 The report shall include popularity information about the foods.  
+        * 1.2.2.4.2.1 Popularity information shall be based on periodical consumption of foods.  
+        * 1.2.2.4.2.2 Information about the consumption of the food shall be calculated from the “Tasted it!” button on the food page.   
+      * 1.2.2.4.3 The report shall include comment statistics about the foods and the restaurant.  
+        * 1.2.2.4.3.1 Comment statistics shall be based on the number of agree/disagree ratios of the comments.  
+    * 1.2.2.5. Servers shall be able to add semantic tags.  
+      * 1.2.2.5.1 Servers shall add semantic tags for the restaurant.  
+        * 1.2.2.5.1.1 Semantic tags on restaurants shall have cuisine information.  
+        * 1.2.2.5.1.2 Semantic tags on restaurants shall have diet information.  
+      * 1.2.2.5.2 Servers shall add semantic tags for the food.  
+        * 1.2.2.5.2.1 Semantic tags for the food shall have allergen information.  
+        * 1.2.2.5.2.2 Semantic tags for the food shall have diet information.  
+        * 1.2.2.5.2.3 Semantic tags for the food shall have information about whether the food is organic.  
+    * 1.2.2.6  Servers shall include a image to their food descriptions.  
+      * 1.2.2.6.1 Image size shall be less than 3 MB.  
+      * 1.2.2.6.2 Image format shall be JPG or PNG.  
+      * 1.2.2.7. Restaurant profile shall include a section at the top of food list which contains quantitatively most consumed 5 foods.  
+      * 1.2.2.8  Restaurant page shall include location information.  
+      * 1.2.2.9. Restaurant page shall include information about working hours.  
+      * 1.2.2.10. Restaurant page shall include average service time.  
+      * 1.2.2.11.  Restaurant page shall include comments section.  
+      * 1.2.2.12.  Restaurant page shall include list of foods.  
+      * 1.2.2.13 Food page shall contain a button labeled as “Tasted it!”.  
+        * 1.2.2.13.1. Food description shall include micronutrients.  
+        * 1.2.2.13.2.  Food description shall include macronutrients.  
+      * 1.2.2.14.  Restaurant pages shall include a map information which can be interacted with through clicking, i.e Google Maps.   
+    
 ###  2. System Requirements    
-**2.1. Functional Requirements**     
-**2.2. Non-Functional Requirements**     
-2.2.1. Security   
-2.2.1.1. Confidentiality, integrity, availability, accountability, privacy and authenticity shall be provided.   
-2.2.1.1.1. Privacy   
-2.2.1.1.1.1. The user’s information shall not be shared, copied or used without user’s permission.   
-2.2.1.1.2. Availability   
-2.2.1.1.2.1. Information shall be available to authorised users when they need them.   
-2.2.2. Usability   
-2.2.2.1. The system shall be user friendly.    
-2.2.2.1.1. Learnability   
-2.2.2.1.1.1. New users shall begin effective interaction.   
-2.2.2.1.1.2. Tutorial for the new users shall be provided.   
-2.2.2.1.1.3. Help document shall be provided.   
-2.2.2.1.2. Flexibility   
-2.2.2.1.2.1. Negotiable task allocation between the user and the system should be provided. (Task-Migratability)   
-2.2.2.1.2.2. The system shall be dialogue initiative.   
-2.2.2.1.3. Robustness   
-2.2.2.1.3.1. User shall be able to evaluate internal conditions of the system. (Observability)   
-2.2.2.1.3.2. The system shall provide support for undoing errors. (Recoverability)   
-2.2.2.1.3.3. The system functionality shall match common user tasks. (Task Conformance)   
-2.2.3. Portability   
-2.2.3.1. The system shall have Web and Mobile client.   
-2.2.3.1.1. The system shall be compatible with latest versions of Google Chrome, Mozilla Firefox and Safari available in 2016.   
-2.2.3.1.2. The system shall be compatible with Android.   
-2.2.4 Reliability   
-2.2.4.1. The system shall recover the last working state in case of crush.   
-2.2.5 Flexibility   
-2.2.5.1. The system shall be designed to add new features easily.   
-2.2.6. Accessibility   
-2.2.6.1. The interface shall be designed according to color-blindness.   
-2.2.6.1. The font size shall be changed for users who have eye discomforts.   
-2.2.7. Efficiency    
-2.2.7.1. The system shall be storage-friendly.    
-2.2.8. Maintainability   
-2.2.8.1. The system shall support previous version for 6 months.   
-2.2.9. Price   
-2.2.9.1. The system shall be free for all users.   
-2.2.10. Operability   
-2.2.10.1. The system shall be kept in safe and reliable functioning operation.   
-2.2.11. Performance   
-2.2.11.1. The maximum response time shall be 5 seconds for all tasks excluding problems regarding users such as network problems etc..
+* **2.1. Functional Requirements**     
+* **2.2. Non-Functional Requirements**     
+  * 2.2.1. Security   
+    * 2.2.1.1. Confidentiality, integrity, availability, accountability, privacy and authenticity shall be provided.   
+      * 2.2.1.1.1. Privacy   
+        * 2.2.1.1.1.1. The user’s information shall not be shared, copied or used without user’s permission.   
+      * 2.2.1.1.2. Availability   
+        * 2.2.1.1.2.1. Information shall be available to authorised users when they need them.   
+  * 2.2.2. Usability   
+    * 2.2.2.1. The system shall be user friendly.    
+      * 2.2.2.1.1. Learnability   
+        * 2.2.2.1.1.1. New users shall begin effective interaction.   
+        * 2.2.2.1.1.2. Tutorial for the new users shall be provided.   
+        * 2.2.2.1.1.3. Help document shall be provided.   
+      * 2.2.2.1.2. Flexibility   
+        * 2.2.2.1.2.1. Negotiable task allocation between the user and the system should be provided. (Task-Migratability)   
+        * 2.2.2.1.2.2. The system shall be dialogue initiative.   
+      * 2.2.2.1.3. Robustness   
+        * 2.2.2.1.3.1. User shall be able to evaluate internal conditions of the system. (Observability)   
+        * 2.2.2.1.3.2. The system shall provide support for undoing errors. (Recoverability)   
+        * 2.2.2.1.3.3. The system functionality shall match common user tasks. (Task Conformance)   
+  * 2.2.3. Portability   
+    * 2.2.3.1. The system shall have Web and Mobile client.   
+      * 2.2.3.1.1. The system shall be compatible with latest versions of Google Chrome, Mozilla Firefox and Safari available in 2016.   
+      * 2.2.3.1.2. The system shall be compatible with Android.   
+  * 2.2.4 Reliability   
+    * 2.2.4.1. The system shall recover the last working state in case of crush.   
+  * 2.2.5 Flexibility   
+    * 2.2.5.1. The system shall be designed to add new features easily.   
+  * 2.2.6. Accessibility   
+    * 2.2.6.1. The interface shall be designed according to color-blindness.   
+    * 2.2.6.2. The font size shall be changed for users who have eye discomforts.   
+  *2.2.7. Efficiency    
+    * 2.2.7.1. The system shall be storage-friendly.    
+  * 2.2.8. Maintainability   
+    * 2.2.8.1. The system shall support previous version for 6 months.   
+  * 2.2.9. Price   
+    * 2.2.9.1. The system shall be free for all users.   
+  * 2.2.10. Operability   
+    * 2.2.10.1. The system shall be kept in safe and reliable functioning operation.   
+  * 2.2.11. Performance   
+    * 2.2.11.1. The maximum response time shall be 5 seconds for all tasks excluding problems regarding users such as network problems etc..
