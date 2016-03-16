@@ -1,1 +1,1 @@
-Mustafa
+This document will be updated regularly. Go for [Project Plan](https://drive.google.com/file/d/0B-Sgx5NERUZhbnY2V1VPN2RZdTQ/view?usp=sharing)
