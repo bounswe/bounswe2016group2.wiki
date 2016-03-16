@@ -1,6 +1,6 @@
 | Audiance      | Purpose       | Delivery Method  | Where | Delivery Frequency | Communicators |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
-| All team members| Partition of tasks | Trello | - | Every necessary moment| Yigit Ozgumuz, Gozde Berk| 
+| All team members| Partition of tasks | Trello | - | Every necessary moment| Yigit Ozgumus, Gozde Berk| 
 | All team members| Getting urgent and simple communication| Whatsup | - |Every necessary moment| All team members| 
 | All team members| Making plans and status evaluation | Meeting | ETA B3 | Every Thursday and Monday| Yigit Ozgumus| 
 | All team members| Making plans and status evaluation | Hangouts | - | Every Saturday | Yigit Ozgumus| 
