@@ -34,94 +34,94 @@
 ## Regular User
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Design Back-end                 |       |       |       |      |       |      |       |         |
+| Design Front-end                |       |       |       |      |       |      |       |         |
+| Build database connections      |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 ## Food Servers
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Design Back-end                 |       |       |       |      |       |      |       |         |
+| Design Front-end                |       |       |       |      |       |      |       |         |
+| Build database connections      |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Profile Page
 ## Regular User
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Personal Information Page       |       |       |       |      |       |      |       |         |
+| History                         |       |       |       |      |       |      |       |         |
+| Favorites Page                  |       |       |       |      |       |      |       |         |
+| Notifications                   |       |       |       |      |       |      |       |         |
 ## Food Servers
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Information Page                |       |       |       |      |       |      |       |         |
+| Ratings                         |       |       |       |      |       |      |       |         |
+| New Post                        |       |       |       |      |       |      |       |         |
+| Notifications                   |       |       |       |      |       |      |       |         |
+| History                         |       |       |       |      |       |      |       |         |
+| Stats                           |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Searching
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Filtered Search                 |       |       |       |      |       |      |       |         |
+| Sorting the result              |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Comment and Social Plugins
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Implementing Comment Box        |       |       |       |      |       |      |       |         |
+| Sharing Buttons                 |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Connection with Other Users
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Implementing Follower List      |       |       |       |      |       |      |       |         |
+| Sharing With Followers          |       |       |       |      |       |      |       |         |
+| Inviting Friends                |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Advanced Searching
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Detailed Filtering              |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Security
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Improved User Security          |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Location Based Search
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Connecting Google Maps          |       |       |       |      |       |      |       |         |
+| Improved Searching              |       |       |       |      |       |      |       |         |
+| Recognising User's Location     |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Suggestions to User based on his/her history
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| User history                    |       |       |       |      |       |      |       |         |
+| Create stats for user           |       |       |       |      |       |      |       |         |
+| Send suggestions to user        |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Detailed Report to Food Servers
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Stats of the Food Servers       |       |       |       |      |       |      |       |         |
+| Create charts for comments      |       |       |       |      |       |      |       |         |
+| Create charts for rates         |       |       |       |      |       |      |       |         |
+| Email to food servers           |       |       |       |      |       |      |       |         |
+| Options for emailing            |       |       |       |      |       |      |       |         |
+| Test                            |       |       |       |      |       |      |       |         |
 # Testing and Documentation
 |                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman | Mustafa |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|:-------:|
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
-|                                 |       |       |       |      |       |      |       |         |
+| Complete test                   |       |       |       |      |       |      |       |         |
+| Tutorial for mobile application |       |       |       |      |       |      |       |         |
+| Tutorial for website            |       |       |       |      |       |      |       |         |
+| Final presentation to customer  |       |       |       |      |       |      |       |         |
 
 
 
