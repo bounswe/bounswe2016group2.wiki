@@ -8,7 +8,13 @@
 
 | Audiance      | Purpose       | Delivery Method  | Where | Delivery Frequency | Communicators |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
-|Regular Costumers| Solving little issues or asking for help| Email | - | Anytime | Costumer service team|
+|Regular Costumers| Solving little issues, answering their helps| Email | - | Anytime | Costumer service team|
+|Regular Costumers| Questionary session for understanding satisfaction rates|Phone call, Email| - | once a week| Costumer service team|
+|Restaurant Owners| Solving little issues, answering their helps| Email | - | Anytime | Costumer service team|
+|Restaurant Owners| Helping them to improve their content with little change | Phone Call | - | in business our | Costumer service team|
+|Restaurant Owners| Helping them to improve their content with big change | Meeting | At costumers restaurant| in business our | Costumer service team|
+|Project Funder|Informing project and budget status| Meeting| office| once in two week| project leader|
+|Project Funder|Discussing project status| Meeting| office| once in three week| all team members|
 | All team members| Partition of tasks | Trello | - | Every necessary moment| Yigit Ozgumus, Gozde Berk| 
 | All team members| Getting urgent and simple communication| Whatsapp | - |Every necessary moment| All team members| 
 | All team members| Making plans and status evaluation | Meeting | ETA B3 | Every Thursday and Monday| Yigit Ozgumus| 
