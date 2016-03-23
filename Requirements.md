@@ -73,7 +73,7 @@ This application  will enable food servers to create a profile and description o
   * 1.1.3. Visitors shall be able to search using semantic tags and filtering.  
 * **1.2. Registered Users**  
   * **1.2.1. Users**  
-    * 1.2.1.1. Search  
+    * 1.2.1.1. **Search**  
       * 1.2.1.1.1 Search shall include filtering option for diet preferences.  
       * 1.2.1.1.2 Search shall include filtering option for campus delivery.  
       * 1.2.1.1.3 Search shall include filtering option for servers which deliver to location of the user.  
@@ -82,39 +82,42 @@ This application  will enable food servers to create a profile and description o
       * 1.2.1.1.6 Search shall include sorting option according to restaurant ratings.  
       * 1.2.1.1.7 Search shall include sorting option according to alphabetical order.  
       * 1.2.1.1.8 Search shall include filtering option for payment options.  
-      * 1.2.1.1.9 Search shall include filtering option for working hours.  
-    * 1.2.1.2. Profile of a user shall include a section about her daily calorie consumption.  
-      * 1.2.1.2.1 Calorie consumption shall be calculated through the macronutrients of the consumed foods.  
-    * 1.2.1.3. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
-    * 1.2.1.4. Profile page of signed in users shall have a section for history.  
-      * 1.2.14.1 The history section shall contain consumption history as a subsection.  
-      * 1.2.1.4.2 The history section shall contain comment history as a subsection.  
-      * 1.2.1.4.3 The history section shall contain rating history as a subsection.  
-    * 1.2.1.5. History page of user profiles shall be visible only to followers whom the user give her permission to.  
-    * 1.2.1.6. Registered users shall be able to follow other users and restaurants.  
-    * 1.2.1.7. Users shall be able to get notification about newly opened restaurants.  
-    * 1.2.1.8. Users shall be able to rate on restaurants about tasted foods.  
-      * 1.2.1.8.1. Food taste shall be included into the rating system.  
-      * 1.2.1.8.2. Restaurant hygiene shall be included into the rating system.  
-      * 1.2.1.8.3. Service quality shall be included into the rating system.  
-      * 1.2.1.8.4.  Service speed shall be included into the rating system.  
-      * 1.2.1.8.5.  Atmosphere of the restaurant shall be included into the rating system.  
-    * 1.2.1.9. Users shall be able to add foods to their “Favorite List”.  
-    * 1.2.1.10. Users shall be able to create new lists.  
-      * 1.2.1.10.1. The list shall either consists of foods or restaurants.  
-    * 1.2.1.11 Users shall be able to save searching criteria.  
-      * 1.2.1.11.1. The saved criterion shall be reached through a button on search page.  
-    * 1.2.1.12. The last search criterion shall be kept for the next.   
-    * 1.2.1.13. Users shall be able to share certain content to social media.  
-      * 1.2.1.13.1. User shall be able to share her profile.  
-      * 1.2.1.13.2. User shall be able to share the restaurant page.  
-      * 1.2.1.13.3. User shall be able to share the food page.  
-      * 1.2.1.13..4. User shall be able to share her comments.  
-      * 1.2.1.13..5. User shall be able to share her lists.  
-    * 1.2.1.14. Users shall be able to upload images to their comments.  
-      * 1.2.1.14.1. Image size shall be less than 3 MB.  
-      * 1.2.1.14.2. Image format shall be JPG or PNG.  
-
+      * 1.2.1.1.9 Search shall include filtering option for working hours. 
+    * 1.2.1.2 **Social Interaction**
+      * 1.2.1.2.1 Users shall be able to rate on restaurants about tasted foods.  
+        * 1.2.1.2.1.1. Food taste shall be included into the rating system.  
+        * 1.2.1.2.1.2. Restaurant hygiene shall be included into the rating system.  
+        * 1.2.1.2.1.3. Service quality shall be included into the rating system.  
+        * 1.2.1.2.1.4. Service speed shall be included into the rating system.  
+        * 1.2.1.2.1.5. Atmosphere of the restaurant shall be included into the rating system. 
+      * 1.2.1.2.2 Users shall be able to share certain content to social media.  
+        * 1.2.1.2.2.1. User shall be able to share her profile.  
+        * 1.2.1.2.2.2. User shall be able to share the restaurant page.  
+        * 1.2.1.2.2.3. User shall be able to share the food page.  
+        * 1.2.1.2.2.4. User shall be able to share her comments.  
+        * 1.2.1.2.2.5. User shall be able to share her lists. 
+      * 1.2.1.2.3. Users shall be able to upload images to their comments.  
+        * 1.2.1.2.3.1. Image size shall be less than 3 MB.  
+        * 1.2.1.2.3.2. Image format shall be JPG or PNG.
+      * 1.2.1.2.4. Registered users shall be able to follow other users and restaurants.  
+      * 1.2.1.2.5. Users shall be able to get notification about newly opened restaurants. 
+    * 1.2.1.3. **Profile**
+      * 1.2.1.3.1. Profile of a user shall include a section about her daily calorie consumption.  
+        * 1.2.1.3.1.1 Calorie consumption shall be calculated through the macronutrients of the consumed foods.  
+      * 1.2.1.3.2 Main page of registered users shall include a section which provides recommendations based on their consumption history.  
+      * 1.2.1.3.3. Profile page of signed in users shall have a section for history.  
+      * 1.2.1.3.4 The history section shall contain consumption history as a subsection.  
+      * 1.2.1.3.5 The history section shall contain comment history as a subsection.  
+      * 1.2.1.3.6 The history section shall contain rating history as a subsection.
+      * 1.2.1.3.7. Users shall be able to add foods to their “Favorite List”.  
+      * 1.2.1.3.8. Users shall be able to create new lists.  
+        * 1.2.1.3.8.1. The list shall either consists of foods or restaurants.  
+      * 1.2.1.3.9. Users shall be able to save searching criteria.  
+        * 1.2.1.3.9.1. The saved criterion shall be reached through a button on search page.  
+      * 1.2.1.3.10. The last search criterion shall be kept for the next.   
+    * 1.2.1.4. **Privacy**  
+      * 1.2.1.4.1. History page of user profiles shall be visible only to followers whom the user give her permission to.  
+       
   * **1.2.2. Servers**  
     * 1.2.2.1 Comments made on servers and foods shall have a rating functionality for positive or negative feedback.  
       * 1.2.2.1.1 Comments section shall be sorted according to difference between positive and negative feedbacks.  
