@@ -29,15 +29,35 @@
 
 ## Sequence Diagram 3
 
-**Actor**
+**Actor**: Registered Server
 
-**Goal**
+**Goal**: Adding a new food to its profile
 
 **Steps**
+
+* Server opens the main profile page
+* Server opens the Content section
+* Clicks content settings and chooses addFood option
+* Enters the name, category, ingredients with amounts and image(optional)
+* The system checks for the validity of the inputs and returns the result.
+  * if successful the new food is added to the food list of the Server
+  * if not, server gets an error message regarding the issue
+
+<img src="https://i.imgur.com/rUk14RW.png" width="800">
 ## Sequence Diagram 4
 
-**Actor**
+**Actor**: Registered User
 
-**Goal**
+**Goal**: Adding a comment to a Server Profile Page
 
 **Steps**
+
+* User opens the main application
+* User opens the server profile page
+* User clicks the comment section and types the comment
+* User can give optional rating in the comment
+* The validity of the user input is checked in the system
+  * if Successful the comment is added to the comment section of the server
+  * if not user gets an error message.
+
+<img src="https://i.imgur.com/Wmrqw24.png" width="800">
