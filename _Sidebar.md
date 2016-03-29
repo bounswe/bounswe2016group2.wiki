@@ -14,6 +14,11 @@
   * [Software Development Project Plan](https://github.com/bounswe/bounswe2016group2/wiki/Software-Development-Project-Plan)
   * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group2/wiki/Responsibility-Assignment-Matrix-(RAM))
   * [Communication Plan](https://github.com/bounswe/bounswe2016group2/wiki/Communication-Plan)
+* **Diagrams**
+  * [Use Case Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Use-Case-Diagrams)
+  * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Sequence-Diagrams)
+  * [Class Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Class-Diagram)
+  * [Activity Diagram](https://github.com/bounswe/bounswe2016group2/wiki/Activity-Diagram)
 
 ## Meeting Notes
 
