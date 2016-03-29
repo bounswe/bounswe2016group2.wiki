@@ -1,6 +1,6 @@
 Welcome to the bounswe2016group2's wiki! 
 
-This repository is for the Cmpe 352 Group Project. You can check our [Trello Board](https://trello.com/b/UDiZdrfz) for Group logistics.
+This repository is for the Cmpe 352 Group Project. You can check our Communication [Trello Board](https://trello.com/b/UDiZdrfz) for Group logistics and you can check our **Trello Project board** through [here](https://trello.com/b/rZN44zEu/know-what-you-eat).
 <!--- and [Google Drive](https://drive.google.com/folder/d/0B8fLne39RMUfTmFtQVdGNmkwVGc/edit) folder for current progress.
 -->
 
