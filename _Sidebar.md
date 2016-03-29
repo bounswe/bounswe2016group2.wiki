@@ -19,6 +19,7 @@
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Sequence-Diagrams)
   * [Class Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Class-Diagram)
   * [Activity Diagram](https://github.com/bounswe/bounswe2016group2/wiki/Activity-Diagram)
+* [Use Cases](https://github.com/bounswe/bounswe2016group2/wiki/Use-Cases)
 
 ## Meeting Notes
 
