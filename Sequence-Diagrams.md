@@ -11,5 +11,5 @@
 * System searches query the food database
 * System returns the results with a new page if result is not null.
 
-![](C:\Users\Enes\Downloads\SearchSequenceDiagram.png)
+![](https://drive.google.com/open?id=0B3laelGbrTuuU240TFZmekFtQVk)
   
