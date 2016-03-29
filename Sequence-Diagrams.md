@@ -43,7 +43,8 @@
   * if successful the new food is added to the food list of the Server
   * if not, server gets an error message regarding the issue
 
-<img src="https://i.imgur.com/rUk14RW.png" width="800">
+<img src="http://i.imgur.com/oopzPXD.png" width="800">
+
 ## Sequence Diagram 4
 
 **Actor**: Registered User
