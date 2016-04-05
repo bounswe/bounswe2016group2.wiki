@@ -121,7 +121,7 @@ This application  will enable food servers to create a profile and description o
   * **1.2.2. Servers**  
     * 1.2.2.1 Comments made on servers and foods shall have a rating functionality for positive or negative feedback.  
       * 1.2.2.1.1 Comments section shall be sorted according to difference between positive and negative feedbacks.  
-    * 1.2.2.2 Servers shall be notified periodically about user feedback on their ***   
+    * 1.2.2.2 Servers shall be notified periodically about user feedback on their profile page.  
     * 1.2.2.3 Servers shall be able to reply on comments on their restaurant and meals.  
     * 1.2.2.4. Analysis reports shall be sent to servers periodically.  
       * 1.2.2.4.1 The period shall be weekly, biweekly, or monthly.  
