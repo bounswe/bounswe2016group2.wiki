@@ -5,5 +5,5 @@
 * [Kağan Sarı](https://github.com/bounswe/bounswe2016group2/issues/48)
 * [Gözde Berk](https://github.com/bounswe/bounswe2016group2/issues/40)
 * [Arda Yörük]()
-* [Erkam Uyanık]()
+* [Erkam Uyanık](https://github.com/bounswe/bounswe2016group2/issues/39)
 * [Osman Aka]()
