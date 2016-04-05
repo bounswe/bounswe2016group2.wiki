@@ -9,7 +9,6 @@
 ## Adding New Food
 <img src="https://cloud.githubusercontent.com/assets/15113365/14297553/1a036b20-fb88-11e5-8c2a-4333c87093b9.png" width=750>
 
-
 ## Sign Up Page
 <img src="http://i.imgur.com/tjlFv2j.png" width=750>
 
