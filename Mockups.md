@@ -6,5 +6,10 @@
 ## Server Main Page
 <img src="http://i.imgur.com/ztFdaWo.png" width=750>
 
+## Sign Up Page
+<img src="http://i.imgur.com/tjlFv2j.png" width=750>
+
+## Log In Page
+<img src="http://i.imgur.com/rcOOdum.png" width=750>
 
 Tool utilized :arrow_forward:  [Creately](http://creately.com/)
