@@ -3,7 +3,7 @@
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/issues/42)
 * [Enes Özipek](https://github.com/bounswe/bounswe2016group2/issues/41)
 * [Kağan Sarı](https://github.com/bounswe/bounswe2016group2/issues/48)
-* [Gözde Berk]()
+* [Gözde Berk](https://github.com/bounswe/bounswe2016group2/issues/40)
 * [Arda Yörük]()
 * [Erkam Uyanık]()
 * [Osman Aka]()
