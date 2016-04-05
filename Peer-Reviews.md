@@ -6,4 +6,4 @@
 * [Gözde Berk](https://github.com/bounswe/bounswe2016group2/issues/40)
 * [Arda Yörük]()
 * [Erkam Uyanık](https://github.com/bounswe/bounswe2016group2/issues/39)
-* [Osman Aka]()
+* [Osman Aka](https://github.com/bounswe/bounswe2016group2/issues/49)
