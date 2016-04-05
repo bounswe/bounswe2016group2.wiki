@@ -20,6 +20,8 @@
   * [Class Diagrams](https://github.com/bounswe/bounswe2016group2/wiki/Class-Diagram)
   * [Activity Diagram](https://github.com/bounswe/bounswe2016group2/wiki/Activity-Diagram)
 * [Use Cases](https://github.com/bounswe/bounswe2016group2/wiki/Use-Cases)
+* [Peer Reviews](https://github.com/bounswe/bounswe2016group2/wiki/Peer-Reviews)
+* [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups)
 
 ## Meeting Notes
 
