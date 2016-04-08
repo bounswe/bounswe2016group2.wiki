@@ -15,4 +15,7 @@
 ## Log In Page
 <img src="http://i.imgur.com/rcOOdum.png" width=750>
 
+## User Profile Page
+<img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
+
 Tool utilized :arrow_forward:  [Creately](http://creately.com/)
