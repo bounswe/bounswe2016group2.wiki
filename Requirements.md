@@ -138,7 +138,7 @@ This application  will enable food servers to create a profile and description o
         * 1.2.2.5.2.1 Semantic tags for the food shall have allergen information.  
         * 1.2.2.5.2.2 Semantic tags for the food shall have diet information.  
         * 1.2.2.5.2.3 Semantic tags for the food shall have information about whether the food is organic.  
-    * 1.2.2.6  Servers shall include a image to their food descriptions.  
+    * 1.2.2.6  Servers shall include an image to their food descriptions.  
       * 1.2.2.6.1 Image size shall be less than 3 MB.  
       * 1.2.2.6.2 Image format shall be JPG or PNG.  
       * 1.2.2.7. Restaurant profile shall include a section at the top of food list which contains quantitatively most consumed 5 foods.  
