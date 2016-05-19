@@ -6,7 +6,7 @@
 |Regular Costumers|People who will use our website and application.|
 |Restaurant Owners|People who will produce content to our website.|
 
-| Audiance      | Purpose       | Delivery Method  | Where | Delivery Frequency | Communicators |
+| Audience      | Purpose       | Delivery Method  | Where | Delivery Frequency | Communicators |
 | ------------- |:-------------:| -----:| -----:| -----:| -----:|
 |Regular Costumers| Solving little issues, answering their helps| Email | - | Anytime | Costumer service team|
 |Regular Costumers| Questionary session for understanding satisfaction rates|Phone call, Email| - | once a week| Costumer service team|
