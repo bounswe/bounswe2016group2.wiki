@@ -49,11 +49,8 @@ This application  will enable food servers to create a profile and description o
 
 **Location:** Restaurants have detailed location information on their public pages.
 
-**Privacy:** Personal information is visible to users who follow each other.
-
 **Label:** Restaurants and foods are labeled such that if a restaurant is open it has an open label and if some food is organic it has organic label.
 
-**Favourites:** User profile has this favourite food/place section which he can share with others.
 
 
 
