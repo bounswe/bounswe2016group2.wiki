@@ -159,7 +159,7 @@ This application  will enable food servers to create a profile and description o
   * 2.2.6. Accessibility   
     * 2.2.6.1. The interface shall be designed according to color-blindness.   
     * 2.2.6.2. The font size shall be changed for users who have eye discomforts.   
-  *2.2.7. Efficiency    
+  * 2.2.7. Efficiency    
     * 2.2.7.1. The system shall be storage-friendly.    
   * 2.2.8. Maintainability   
     * 2.2.8.1. The system shall support previous version for 6 months.   
