@@ -8,6 +8,9 @@
 
 <img src="https://cloud.githubusercontent.com/assets/8464165/14286131/b1b5fbcc-fb56-11e5-9221-1a53046f5227.png" width=750>
 
+## Food Rating(Registered User)
+
+<img src="https://cloud.githubusercontent.com/assets/8464165/18932752/82b498b0-85da-11e6-85d2-324575adc955.png" width=750>
 
 ## Server Main Page 
 <img src="http://i.imgur.com/ztFdaWo.png" width=750>
