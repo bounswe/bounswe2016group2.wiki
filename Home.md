@@ -53,8 +53,8 @@ You can find the description of the project through [here](https://github.com/bo
 * [Enes Özipek](https://github.com/bounswe/bounswe2016group2/wiki/Enes-Özipek)
 * [Kağan Sarı](https://github.com/bounswe/bounswe2016group2/wiki/Kağan-Sarı)
 * [Arda Yörük](https://github.com/bounswe/bounswe2016group2/wiki/Arda-Yörük)
-* [Osman Aka](https://github.com/bounswe/bounswe2016group2/wiki/Osman-Aka)
-* [Mustafa Özen](https://github.com/bounswe/bounswe2016group2/wiki/Mustafa-Özen)
+* [Murat Sinan Açlan](https://github.com/bounswe/bounswe2016group2/wiki/Murat-Sinan-Aclan)
+
 
 ## Customized Labels
 
