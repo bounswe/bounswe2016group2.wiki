@@ -62,7 +62,7 @@ This application  will enable food servers to create a profile and description o
   * 1.1.2. Guests  shall be able to search for foods, registered users, servers.  
     * 1.1.2.1. Guests shall be able to use manual search.   
 * **1.2. Registered Users**  
-  * **1.2.1. Users**  
+  * **1.2.1. Regular Users**  
     * 1.2.1.1. **Manual Search**  
       * 1.2.1.1.1. Search shall include filtering option for diet preferences.    
       * 1.2.1.1.2. Search shall include filtering option for location of the server.  
