@@ -36,7 +36,7 @@
 * [Meeting 5 - 11.3.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-5---11.3.2016)
 * [Customer Meeting 1 - 28.03.2016](https://github.com/bounswe/bounswe2016group2/wiki/Customer-Meeting-1---28.3.2016)
 * [Meeting 6 - 8.4.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-6---8.4.2016)
-
+* [Meeting 7 - 06.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-7---06.10.2016)
 ## Group Members
 
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
