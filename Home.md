@@ -29,7 +29,7 @@ You can find the description of the project through [here](https://github.com/bo
   * [Activity Diagram](https://github.com/bounswe/bounswe2016group2/wiki/Activity-Diagram)
 * [Use Cases](https://github.com/bounswe/bounswe2016group2/wiki/Use-Cases)
 * [Peer Reviews](https://github.com/bounswe/bounswe2016group2/wiki/Peer-Reviews)
-* [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups)
+* [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups) (Last Update: 10.10.16)
 * [Test Plan](https://github.com/bounswe/bounswe2016group2/wiki/Test-Plan)
 * [Test Web Project](https://github.com/bounswe/bounswe2016group2/wiki/Test-Web-Project)
 
