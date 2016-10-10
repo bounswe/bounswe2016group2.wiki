@@ -9,7 +9,7 @@
 
 ### 1.3 After signing up, she makes a search
 (update)
-<img src="https://cloud.githubusercontent.com/assets/8464165/19245795/bb868c98-8f2b-11e6-9fad-6f56b2b4e81d.png" width=750>
+<img src="https://cloud.githubusercontent.com/assets/8464165/19246552/95c94992-8f2f-11e6-9116-421e6d166ceb.png" width=750>
 
 ### 1.4 She wants to see details of the food she liked from the search results
 (update)
