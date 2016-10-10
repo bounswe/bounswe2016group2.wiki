@@ -14,7 +14,7 @@
 ### 1.4 She wants to see details of the food she liked from the search results
 (update)
 
-<img src="https://cloud.githubusercontent.com/assets/8464165/18932752/82b498b0-85da-11e6-85d2-324575adc955.png" width=750>
+<img src="https://cloud.githubusercontent.com/assets/8464165/19246743/822c0054-8f30-11e6-9a42-39268e57e28e.png" width=750>
 
 ### 1.5 She goes to the Server page of the food
 ![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19244665/11114654-8f26-11e6-9cea-c153d57c0944.png)
