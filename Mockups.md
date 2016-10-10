@@ -1,26 +1,40 @@
-## Sign Up Page
+## User Scenario
+
+### 1.1 A guest visits homepage
+(update)
+
+### 1.2 She decides to sign up as a user
+(update)
 <img src="http://i.imgur.com/tjlFv2j.png" width=750>
 
-## Log In Page
-<img src="http://i.imgur.com/rcOOdum.png" width=750>
-
-## Advance search
-
+### 1.3 After signing up, she makes a search
+(update)
 <img src="https://cloud.githubusercontent.com/assets/8464165/14286131/b1b5fbcc-fb56-11e5-9221-1a53046f5227.png" width=750>
 
-## Food Rating(Registered User)
-
+### 1.4 She wants to see details of the food she liked from the search results
+(update)
 <img src="https://cloud.githubusercontent.com/assets/8464165/18932752/82b498b0-85da-11e6-85d2-324575adc955.png" width=750>
 
-## Server Main Page 
+### 1.5 She goes to the Server page of the food
+![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19244665/11114654-8f26-11e6-9cea-c153d57c0944.png)
+
+### 1.6 She goes to the comment section of the Server to write about her thoughts
+(update)
+
+### 1.7 After leaving a comment, she goes to her profile page to see details of her history and daily consumption
+(update)
+<img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
+
+##Server Scenario
+
+### 2.1 A guest signs up as a Server
+(update)
+
+### 2.2 Server visits Server page after creating it
 <img src="http://i.imgur.com/ztFdaWo.png" width=750>
 
-## Adding New Food 
+## 2.3 They want to add a new food to the Server page
 <img src="https://cloud.githubusercontent.com/assets/15113365/14297553/1a036b20-fb88-11e5-8c2a-4333c87093b9.png" width=750>
 
-
-
-## User Profile Page
-<img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
 
 Tool utilized :arrow_forward:  [Creately](http://creately.com/)
