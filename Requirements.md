@@ -58,7 +58,9 @@ This application  will enable food servers to create a profile and description o
 * **1.1. Unregistered Users**  
   * 1.1.1. Guests shall be able to register to the website through mobile app or website.  
     * 1.1.1.1. Guests shall be able to register either as a user or a Server.  
-    * 1.1.1.2. Guest shall provide a valid email for their registration.  
+    * 1.1.1.2. Guest shall provide a username, a valid email address, and a password to sign up as a user.
+    * 1.1.1.3. Guest shall provide a Server name, a valid email address, the tax ID number of the Server, a phone number, and a password to sign up as a Server.
+      * 1.1.1.3.1. The created account shall be confirmed through provided tax ID number.
   * 1.1.2. Guests  shall be able to search for foods, registered users, servers.  
     * 1.1.2.1. Guests shall be able to use manual search.   
 * **1.2. Registered Users**  
@@ -85,13 +87,14 @@ This application  will enable food servers to create a profile and description o
       * 1.2.1.2.2. Users shall be able to upload images to their comments.  
         * 1.2.1.2.2.1. Image size shall be less than 3 MB.  
         * 1.2.1.2.2.2. Image format shall be JPG or PNG.
-      * 1.2.1.2.3. Users shall be able to follow other users and servers.  
+      * 1.2.1.2.3. Users shall be able to follow servers.  
       * 1.2.1.2.4. Users shall be able to get notification about newly opened restaurants.     
       * 1.2.1.2.5. Users shall comment on food and server pages and see the other comments.
       * 1.2.1.2.6. Users shall sign the food tasted by "Tasted it" button.
     * 1.2.1.3. **Profile**
       * 1.2.1.3.1. Profile of a user shall include a section about her daily calorie consumption.  
-        * 1.2.1.3.1.1 Calorie consumption shall be calculated through the macronutrients and micronutrients of the consumed foods.  
+        * 1.2.1.3.1.1. Calorie consumption shall be calculated through the macro-nutrients and micro-nutrients of the consumed foods.  
+        * 1.2.1.3.1.2. User shall be able to select a time period for her calorie consumption.
       * 1.2.1.3.2. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
       * 1.2.1.3.3. Profile page of signed in users shall have a section for consumption history.    
       * 1.2.1.3.4. Users shall be able to add foods to their “Favorite List”.     
