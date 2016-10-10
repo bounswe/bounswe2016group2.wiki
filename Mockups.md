@@ -13,16 +13,18 @@
 
 ### 1.4 She wants to see details of the food she liked from the search results
 (update)
+
 <img src="https://cloud.githubusercontent.com/assets/8464165/18932752/82b498b0-85da-11e6-85d2-324575adc955.png" width=750>
 
 ### 1.5 She goes to the Server page of the food
 ![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19244665/11114654-8f26-11e6-9cea-c153d57c0944.png)
 
 ### 1.6 She goes to the comment section of the Server to write about her thoughts
-(update)
+![ServerComment-user_web](https://cloud.githubusercontent.com/assets/15113365/19246128/7e35aa7a-8f2d-11e6-87a0-80f22126ed3e.png)
 
 ### 1.7 After leaving a comment, she goes to her profile page to see details of her history and daily consumption
 (update)
+
 <img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
 
 ##Server Scenario
