@@ -59,8 +59,7 @@ This application  will enable food servers to create a profile and description o
   * 1.1.1. Guests shall be able to register to the website through mobile app or website.  
     * 1.1.1.1. Guests shall be able to register either as a user or a Server.  
     * 1.1.1.2. Guest shall provide a username, a valid email address, and a password to sign up as a user.
-    * 1.1.1.3. Guest shall provide a Server name, a valid email address, the tax ID number of the Server, a phone number, and a password to sign up as a Server.
-      * 1.1.1.3.1. The created account shall be confirmed through provided tax ID number.
+    * 1.1.1.3. Guest shall provide a Server name, a valid email address, a phone number, and a password to sign up as a Server.
   * 1.1.2. Guests  shall be able to search for foods, registered users, servers.  
     * 1.1.2.1. Guests shall be able to use manual search.   
 * **1.2. Registered Users**  
