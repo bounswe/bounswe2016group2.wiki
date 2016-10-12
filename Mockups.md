@@ -13,7 +13,7 @@
 
 ## Food Page
 
-![](https://cloud.githubusercontent.com/assets/17164370/19329254/6e0c22b4-90e0-11e6-905d-4a9d3e620398.png)
+![](https://cloud.githubusercontent.com/assets/17164370/19330443/18f2f0bc-90e7-11e6-91b8-db201f37a4ab.png)
 
 ## Sign up as Server
 
@@ -21,7 +21,7 @@
 
 ## Server Page
 
-![](https://cloud.githubusercontent.com/assets/17164370/19330134/3eecb944-90e5-11e6-977c-50aa598b488c.png)
+![](https://cloud.githubusercontent.com/assets/17164370/19330445/1aabc44c-90e7-11e6-9a88-364e74406424.png)
 
 # Web
 ## User Scenario
