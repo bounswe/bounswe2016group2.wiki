@@ -1,3 +1,9 @@
+# Android
+## Sign up or login
+
+![](https://cloud.githubusercontent.com/assets/17164370/19328978/198524e4-90df-11e6-8242-040dfab1495d.png)
+
+# Web
 ## User Scenario
 
 ### 1.1 A guest visits homepage
