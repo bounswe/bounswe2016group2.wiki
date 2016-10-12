@@ -18,6 +18,11 @@
 ## Sign up as Server
 
 ![](https://cloud.githubusercontent.com/assets/17164370/19329215/429dc8b2-90e0-11e6-97b7-50cd058020fc.png)
+
+## Server Page
+
+![](https://cloud.githubusercontent.com/assets/17164370/19330134/3eecb944-90e5-11e6-977c-50aa598b488c.png)
+
 # Web
 ## User Scenario
 
