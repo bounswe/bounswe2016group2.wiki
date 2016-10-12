@@ -34,11 +34,10 @@
 <img src="http://i.imgur.com/tjlFv2j.png" width=750>
 
 ### 1.3 After signing up, she makes a search
-(update)
+
 <img src="https://cloud.githubusercontent.com/assets/8464165/19246552/95c94992-8f2f-11e6-9116-421e6d166ceb.png" width=750>
 
 ### 1.4 She wants to see details of the food she liked from the search results
-(update)
 
 <img src="https://cloud.githubusercontent.com/assets/8464165/19249542/d13592a6-8f3e-11e6-87e6-c16b2ebfdf4a.png" width=750>
 
@@ -46,7 +45,7 @@
 ![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19244665/11114654-8f26-11e6-9cea-c153d57c0944.png)
 
 ### 1.6 She goes to the comment section of the Server to write about her thoughts
-![ServerComment-user_web](https://cloud.githubusercontent.com/assets/15113365/19246128/7e35aa7a-8f2d-11e6-87a0-80f22126ed3e.png)
+![ServerComment-user_web](https://cloud.githubusercontent.com/assets/15113365/19330500/7421add4-90e7-11e6-98b0-6e704c203b04.png)
 
 ### 1.7 After leaving a comment, she goes to her profile page to see details of her history and daily consumption
 (update)
