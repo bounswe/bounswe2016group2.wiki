@@ -42,7 +42,7 @@
 <img src="https://cloud.githubusercontent.com/assets/8464165/19249542/d13592a6-8f3e-11e6-87e6-c16b2ebfdf4a.png" width=750>
 
 ### 1.5 She goes to the Server page of the food
-![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19244665/11114654-8f26-11e6-9cea-c153d57c0944.png)
+![ServerPage-user_web](https://cloud.githubusercontent.com/assets/15113365/19330796/34fdf232-90e9-11e6-9861-c7c19f419ef9.png)
 
 ### 1.6 She goes to the comment section of the Server to write about her thoughts
 ![ServerComment-user_web](https://cloud.githubusercontent.com/assets/15113365/19330500/7421add4-90e7-11e6-98b0-6e704c203b04.png)
