@@ -30,9 +30,7 @@
 (update)
 
 ### 1.2 She decides to sign up as a user
-(update)
-<img src="http://i.imgur.com/tjlFv2j.png" width=750>
-
+![SignUp-user_web](https://cloud.githubusercontent.com/assets/15113365/19331225/1bca8d40-90ec-11e6-8933-19411bab88fa.png)
 ### 1.3 After signing up, she makes a search
 
 <img src="https://cloud.githubusercontent.com/assets/8464165/19246552/95c94992-8f2f-11e6-9116-421e6d166ceb.png" width=750>
@@ -55,7 +53,7 @@
 ##Server Scenario
 
 ### 2.1 A guest signs up as a Server
-(update)
+![SignUp-server_web](https://cloud.githubusercontent.com/assets/15113365/19331224/1bc8b1c8-90ec-11e6-8b17-16d52a4d42d4.png)
 
 ### 2.2 Server visits Server page after creating it
 <img src="http://i.imgur.com/ztFdaWo.png" width=750>
