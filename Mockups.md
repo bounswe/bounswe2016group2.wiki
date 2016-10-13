@@ -27,6 +27,10 @@
 
 ![](https://cloud.githubusercontent.com/assets/5840669/19342483/b603457a-913a-11e6-8fff-9ae526ccf32c.png)
 
+## Comment Page
+
+![](https://cloud.githubusercontent.com/assets/5840669/19343247/080ed548-913e-11e6-87c3-ec529debb7e2.png)
+
 # Web
 ## User Scenario
 
