@@ -47,7 +47,7 @@
 | Test                            | L     |       |       |      | S     |      |       |
 # Profile Page
 ## Regular User
-|                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Osman |
+|                                 | Yiğit | Gözde | Erkam | Enes | Kağan | Arda | Murat |
 |:-------------------------------:|:-----:|:-----:|:-----:|:----:|:-----:|:----:|:-----:|
 | Personal Information Page       | A     | R     |       |      |       |      | L     |
 | History                         | S     | A     | R     | C    | L     |      |       |
