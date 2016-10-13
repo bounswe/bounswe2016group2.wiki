@@ -39,7 +39,7 @@
 ## User Scenario
 
 ### 1.1 A guest visits homepage
-(update)
+http://imgur.com/a/4KaIv
 
 ### 1.2 She decides to sign up as a user
 ![SignUp-user_web](https://cloud.githubusercontent.com/assets/15113365/19331225/1bca8d40-90ec-11e6-8933-19411bab88fa.png)
