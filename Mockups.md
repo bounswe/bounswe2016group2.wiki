@@ -23,6 +23,10 @@
 
 ![](https://cloud.githubusercontent.com/assets/17164370/19330445/1aabc44c-90e7-11e6-9a88-364e74406424.png)
 
+## Search Results
+
+![](https://cloud.githubusercontent.com/assets/5840669/19342483/b603457a-913a-11e6-8fff-9ae526ccf32c.png)
+
 # Web
 ## User Scenario
 
