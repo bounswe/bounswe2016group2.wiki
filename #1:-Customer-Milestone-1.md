@@ -22,7 +22,7 @@ The main objective of this milestone was to make last refinements to the require
 
 ## Work and Deliverables
 
-Main parts of the work done for this milestone are updated requirements and mockups. Alongside those, necessary updated are done for the plans.
+Main parts of the work done for this milestone are updated requirements and mockups. Alongside those, necessary updates are done for the plans.
 
 * [Requirements](https://github.com/bounswe/bounswe2016group2/wiki/Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups)  
@@ -37,11 +37,27 @@ Main parts of the work done for this milestone are updated requirements and mock
 
 * Customer were not very satisfied with the project presentation. This is mostly due to the lack of details at some mockup pages such as profile page and daily calorie consumption. We understand their concerns. We want to ensure that we are more closely aligned with the customer for this project than they think. We will make necessary corrections according to the feedback we got during the presentation. 
 
-* We have decided to the languages, frameworks, and development environments for the implementation phase. Responsibilities are redistributed among the members with newly joined one.
+* We have decided to the languages, frameworks, and development environments for the implementation phase. Responsibilities are redistributed among the members with newly joined one. Still, the plans need to be updated again with added details.
 
 * We are on the track according to our plans. This week the implementation phase will be started completely. We already have main structures for android and backend parts on our Github repository. 
 
 ## Actions
 
+* Go through requirements again. Make sure to resolve inconsistent parts and remove unnecessary features. 
+
+* Communicate with the customers to make sure that the requirements does not miss any features the customers wanted. 
+
+* Update development plan with android and design tasks
+
+* Complete initial project setup and base structure of Android project
+
 ## Next Milestone
+
+Milestone 1
+
+10.11.2016
+
+* A working version with the core functionalities for web and mobile
+* More refined and precise requirements without ambiguity
+* Team communication and workflow integration regarding issue management
 
