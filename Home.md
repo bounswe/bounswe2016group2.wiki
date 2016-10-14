@@ -47,6 +47,7 @@ You can find the description of the project through [here](https://github.com/bo
 * [Customer Meeting 1 - 29.9.2016](https://github.com/bounswe/bounswe2016group2/wiki/Customer-Meeting-1-29.9.2016)
 * [Customer Meeting 2 - 06.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Customer-Meeting-2-06.10.2016)
 * [Meeting 7 - 06.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-7---06.10.2016)
+* [Meeting 8 - 13.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-8---13.10.2016)
 
 ## Group Members
 
