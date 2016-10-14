@@ -41,6 +41,10 @@
 * [Meeting 7 - 06.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-7---06.10.2016)
 * [Meeting 8 - 13.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-8---13.10.2016)
 
+## Milestone Reports
+
+* [#1: Customer Milestone 1](https://github.com/bounswe/bounswe2016group2/wiki/%231:-Customer-Milestone-1)
+
 ## Group Members
 
 * [Yiğit Özgümüş](https://github.com/bounswe/bounswe2016group2/wiki/Yiğit-Özgümüş)
