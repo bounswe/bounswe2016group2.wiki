@@ -67,3 +67,4 @@
 
 * [Git Versioning System](https://github.com/bounswe/bounswe2016group2/wiki/Git-Versioning-System)   
 * [Homework 2 Materials](https://github.com/bounswe/bounswe2016group2/wiki/Homework-2-Materials)
+* [Running Django on local server](https://github.com/bounswe/bounswe2016group2/wiki/Running-Django-on-local-host)
