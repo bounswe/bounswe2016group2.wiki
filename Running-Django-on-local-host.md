@@ -22,7 +22,7 @@ Create a new database 'eatright' which our Django application will connect to
 
 `mysql> CREATE DATABASE eatright;`
 
-_*For now, Your username and password must be the same as defined in SETTINGS.py, but it is temporary, and going to be able to configured by developer. Application is going to get credentials from environment up to the next milestone._
+_*For now, Your username and password must be the same as defined in SETTINGS.py, but it is temporary and going to be configurable by developer. Application is going be able to get credentials from environment variables up to the next milestone._
 
 ***
 
