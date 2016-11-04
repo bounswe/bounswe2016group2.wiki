@@ -69,6 +69,7 @@ Finally, start local Django server
 ***
 
 Go to http://127.0.0.1:8000 and see if it works
+
 Use API on http://127.0.0.1:8000/api base. Postman is recommended
 
 https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop
