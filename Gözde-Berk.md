@@ -1,2 +1,2 @@
 Hi everyone!
-I'm Gözde Berk. I'm junior cmpe student. I'm the one who is always smiling :) I like working with Java, C# and SQL. For detailed information about me you can take a look at my linkedin page: https://tr.linkedin.com/in/gozdeberk
+I'm Gözde Berk. I'm senior cmpe student. I'm the one who is always smiling :) I like working with Java, C# and SQL. For detailed information about me you can take a look at my linkedin page: https://tr.linkedin.com/in/gozdeberk
