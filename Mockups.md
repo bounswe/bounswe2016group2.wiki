@@ -58,7 +58,8 @@ http://imgur.com/a/4KaIv
 ![ServerComment-user_web](https://cloud.githubusercontent.com/assets/15113365/19330500/7421add4-90e7-11e6-98b0-6e704c203b04.png)
 
 ### 1.7 After leaving a comment, she goes to her profile page to see details of her history and daily consumption
-(update)
+![user goes to profile page](https://cloud.githubusercontent.com/assets/7761592/20112060/7a4e8d50-a5f3-11e6-8c50-34bd881fed37.png)
+
 
 <img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
 
