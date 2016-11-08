@@ -61,8 +61,6 @@ http://imgur.com/a/4KaIv
 ![user goes to profile page](https://cloud.githubusercontent.com/assets/7761592/20112060/7a4e8d50-a5f3-11e6-8c50-34bd881fed37.png)
 
 
-<img src="https://cloud.githubusercontent.com/assets/7761592/14332361/db3742fc-fc51-11e5-8d1d-7f1e584b432b.png" width=750>
-
 ##Server Scenario
 
 ### 2.1 A guest signs up as a Server
