@@ -80,4 +80,4 @@ Go to http://127.0.0.1:8000 and see if it works
 Use API on http://127.0.0.1:8000/api base. [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) is recommended
 
 
-For detailed information about API, check the documentation (@TODO: link)
+For detailed information about API, check the [documentation](https://github.com/bounswe/bounswe2016group2/wiki/API-Documentation)
