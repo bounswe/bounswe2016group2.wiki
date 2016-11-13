@@ -53,7 +53,7 @@ Main parts of the work done for this milestone are updated requirements and mock
 
 ## Next Milestone
 
-Milestone 1
+Milestone 2
 
 10.11.2016
 
