@@ -52,6 +52,7 @@ You can find the description of the project through [here](https://github.com/bo
 * [Meeting 9 - 27.10.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-9)
 * [Customer Meeting 4 - 03.11.2016](https://github.com/bounswe/bounswe2016group2/wiki/Customer-Meeting-4,-03.11.2016)
 * [Meeting 10 - 03.11.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-10)
+* [Meeting 11 - 10.11.2016](https://github.com/bounswe/bounswe2016group2/wiki/Meeting-11)
 
 ## Milestone Reports
 
