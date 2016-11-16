@@ -31,8 +31,8 @@ Murat Sinan Açlan was absent
 | Person | Action Item | Deadline |
 |--------|-------------|----------|
 | Kağan | Prepare a doc for API | 03.11.2016 |
-| Yiğit | Responsible for user home activity and food page (android) | 03.11.2016 |
-| Gözde | Responsible for add food page (android) | 03.11.2016 |
+| Yiğit | Responsible for user home activity and add food page (android) | 03.11.2016 |
+| Gözde | Responsible for food page (android) | 03.11.2016 |
 | Enes | Responsible for sign in, sign up, and server page (android) | 03.11.2016 |
 | Frontend team | Those who don't know React will learn React | 03.11.2016 |
 | Erkam, Kağan | Learn how to set up React project structure, set up base React project | 03.11.2016 |
