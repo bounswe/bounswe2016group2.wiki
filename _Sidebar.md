@@ -50,6 +50,7 @@
 
 * [#1: Customer Milestone 1](https://github.com/bounswe/bounswe2016group2/wiki/%231:-Customer-Milestone-1)
 * [#2: Customer Milestone 2](https://github.com/bounswe/bounswe2016group2/wiki/%232:-Customer-Milestone-2)
+* [#3: Customer Milestone 3](https://github.com/bounswe/bounswe2016group2/wiki/%233:-Customer-Milestone-3)
 
 ## Group Members
 
