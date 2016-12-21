@@ -19,35 +19,29 @@ This application  will enable food servers to create a profile and description o
 
 **Comment:** Allows both the user and the server to interact with each other.
 
-**Rating:** Restaurants are rated by their hygiene, taste and service quality.
+**Rating:** Restaurants are rated by taste. Servers are also rated.
 
 **Notification:** User is notified when a server of his preference is open. Servers are also notified by emails about positive and negative feedbacks the users give. 
 
 **Image:** Servers include images for food descriptions and users are able to post images in comments.
 
-**Regular User Profile:** Each regular user has a user profile that contains personal preferences, history of consumption, favourite foods.
+**Regular User Profile:** Each regular user has a user profile that contains personal preferences, history of consumption.
 
-**Semantic Tag:** Used for grouping restaurants and foods on different factors. (i.e. For restaurants, cuisine,diet information. For foods, allergen, diet, organic information.)
+**Semantic Tag:** Used for tagging foods and recommendation.
 
 **Filter:** Could be either on restaurants or foods. Restaurants could be filtered by location and labels. Foods could be filtered by ingredients, cuisine type, regimes or allergenic types. 
 
 **Sorting:** Restaurants on alphabetical ordering, popularity and ratings, foods on total calorie amount and which cuisine they belong to.
 
-**Payment:** Payment options such as credit/debit card, cash, ticket..
-
-**Working hours:** When the restaurants are open.
-
 **Micronutrients:** Nutrients that humans consume in small quantities throughout life such as vitamins.
 
 **Macronutrients:** Chemical elements that humans consume in the largest quantities. Three primary macronutrients are carbohydrate, fat and protein.
 
-**Server Profile:** Restaurants have their own profile including a section at the top of food list which contains quantitatively most consumed foods, contact info, location, ratings.
+**Server Profile:** Restaurants have their own profile including a section at the top of food list which contains quantitatively most consumed foods, comments, ratings.
 
-**Recommendations:** Main page of regular users include a section which provides recommendations based on their consumption history
+**Recommendations:** Main page of regular users include a section which provides recommendations based on their consumption history.
 
 **History:** Keeps track of what the regular user has consumed.
-
-**Location:** Restaurants have detailed location information on their public pages.
 
 **Label:** Restaurants and foods are labeled such that if a restaurant is open it has an open label and if some food is organic it has organic label.
 
@@ -66,60 +60,49 @@ This application  will enable food servers to create a profile and description o
   * **1.2.1. Regular Users**  
     * 1.2.1.1. **Manual Search**  
       * 1.2.1.1.1. Search shall include filtering option for diet preferences.    
-      * 1.2.1.1.2. Search shall include filtering option for location of the server.  
-      * 1.2.1.1.3. Search shall include filtering option for cuisine types.  
-      * 1.2.1.1.4. Search shall include filtering option for allergenic ingredients.  
-      * 1.2.1.1.5. Search shall include sorting option according to restaurant ratings.  
-      * 1.2.1.1.6. Search shall include sorting option according to alphabetical order.  
-      * 1.2.1.1.7. Search shall include filtering option for payment options.  
-      * 1.2.1.1.8. Search shall include filtering option for working hours.     
-      * 1.2.1.1.9. Search shall be done according to name.    
-      * 1.2.1.1.10. Search shall be done according to the server.    
+      * 1.2.1.1.2. Search shall include filtering option for calorie and macronutrients.   
+      * 1.2.1.1.3. Search shall include filtering option for allergenic ingredients. 
+      * 1.2.1.1.4. Search shall include sorting option according to food ratings.  
+      * 1.2.1.1.5. Search shall include sorting option according to server ratings.  
+      * 1.2.1.1.6. Search shall include sorting option according to alphabetical order.      
+      * 1.2.1.1.7. Search shall be done according to name.    
+      * 1.2.1.1.8. Search shall be done according to the server. 
+      * 1.2.1.1.8. Search shall be done according to the tag. 
     * 1.2.1.2. **Automatic Search**
-      * 1.2.1.2.1. Search shall be done automatically according to the last search criteria.   
+      * 1.2.1.2.1. Search shall be done automatically according to the preferences.   
     * 1.2.1.2. **Social Interaction**
-      * 1.2.1.2.1 Users shall be able to rate on restaurants about tasted foods.  
-        * 1.2.1.2.1.1. Food taste shall be included into the rating system.  
-        * 1.2.1.2.1.2. Restaurant hygiene shall be included into the rating system.  
-        * 1.2.1.2.1.3. Service quality shall be included into the rating system.   
-        * 1.2.1.2.1.4. Atmosphere of the restaurant shall be included into the rating system.  
+      * 1.2.1.2.1 Users shall be able to rate on foods.  
+        * 1.2.1.2.1.1. Food taste shall be included into the rating system.   
       * 1.2.1.2.2. Users shall be able to upload images to their comments.  
         * 1.2.1.2.2.1. Image size shall be less than 3 MB.  
-        * 1.2.1.2.2.2. Image format shall be JPG or PNG.
-      * 1.2.1.2.3. Users shall be able to follow servers.  
-      * 1.2.1.2.4. Users shall be able to get notification about newly opened restaurants.     
-      * 1.2.1.2.5. Users shall comment on food and server pages and see the other comments.
-      * 1.2.1.2.6. Users shall sign the food tasted by "Tasted it" button.
+        * 1.2.1.2.2.2. Image format shall be JPG or PNG.     
+      * 1.2.1.2.3. Users shall comment on food and server pages and see the other comments.
+      * 1.2.1.2.4. Users shall sign the food tasted by "Tasted it" button.       
+      * 1.2.1.2.5. Users shall be able to rate on servers. 
     * 1.2.1.3. **Profile**
       * 1.2.1.3.1. Profile of a user shall include a section about her daily calorie consumption.  
         * 1.2.1.3.1.1. Calorie consumption shall be calculated through the macro-nutrients and micro-nutrients of the consumed foods.  
         * 1.2.1.3.1.2. User shall be able to select a time period for her calorie consumption.
       * 1.2.1.3.2. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
       * 1.2.1.3.3. Profile page of signed in users shall have a section for consumption history.    
-      * 1.2.1.3.4. Users shall be able to add foods to their “Favorite List”.     
+      * 1.2.1.3.4. Users shall be able to add diets to his/her profile.     
       * 1.2.1.3.5. The last search criterion shall be kept for the next.   
-       
+    * 1.2.1.4. **Add Food**
+      * 1.2.1.4.1. Users shall be able to add food.   
   * **1.2.2. Servers**    
-    * 1.2.2.1. Servers shall be able to reply on comments on their restaurant and meals.    
+    * 1.2.2.1. Servers shall be able to add food.    
     * 1.2.2.2. Servers shall be able to add semantic tags.  
-      * 1.2.2.2.1 Servers shall add semantic tags for the restaurant.  
-        * 1.2.2.2.1.1. Semantic tags on restaurants shall have cuisine information.    
-      * 1.2.2.2.2. Servers shall add semantic tags for the food.  
-        * 1.2.2.2.2.1. Semantic tags for the food shall have allergen information.  
-        * 1.2.2.2.2.2. Semantic tags for the food shall have diet information.    
+      * 1.2.2.2.1 Servers shall add semantic tags for the food.        
     * 1.2.2.3.  Servers shall include an image to their food descriptions.  
       * 1.2.2.3.1. Image size shall be less than 3 MB.  
       * 1.2.2.3.2. Image format shall be JPG or PNG.  
-    * 1.2.2.4. Restaurant profile shall include a section at the top of food list which contains quantitatively most consumed 5 foods.  
-    * 1.2.2.5.  Restaurant page shall include location information.  
-    * 1.2.2.6. Restaurant page shall include information about working hours.   
-    * 1.2.2.7.  Restaurant page shall include comments section.  
-    * 1.2.2.8.  Restaurant page shall include list of foods.  
-    * 1.2.2.9. Food page shall contain a button labeled as “Tasted it!”.  
-    * 1.2.2.10. Food description shall include the ingredients. 
-      * 1.2.2.10.1. Food description shall include micronutrients and macronutrients which are calculated from the ingredients automatically.     
-      * 1.2.2.10.2. Food description shall include calorie depending on the ingredients.       
-    * 1.2.2.11.  Restaurant pages shall include a map information which can be interacted with through clicking, i.e Google Maps.   
+    * 1.2.2.4. Restaurant profile shall include a top consumed food(s). 
+    * 1.2.2.5.  Restaurant page shall include comments section.  
+    * 1.2.2.6.  Restaurant page shall include list of foods.  
+    * 1.2.2.7. Food page shall contain a button labeled as “Tasted it!”.  
+    * 1.2.2.8. Food page shall include the ingredients. 
+      * 1.2.2.10.1. Food page shall include micronutrients and macronutrients which are calculated from the ingredients automatically.     
+      * 1.2.2.10.2. Food page shall include calorie depending on the ingredients.         
     
 ###  2. System Requirements    
 * **2.1. Functional Requirements**  
@@ -127,7 +110,7 @@ This application  will enable food servers to create a profile and description o
   *  2.1.2. The system shall warn the user if he or she is about selecting a food which contains some nutrients she does not want
   *  2.1.3. The system shall allow a user to see top foods of a restaurant to which s/he is going.
   *  2.1.4. The system shall allow a user to sort a list of foods according to some fields which are set beforehand.(Ingredients, calorie etc.)
-  *  2.1.5. The system shall allow a user to rate a food or server in terms of some subcategories which are also set beforehand.
+  *  2.1.5. The system shall allow a user to rate a food or server.
 * **2.2. Non-Functional Requirements**     
   * 2.2.1. Security   
     * 2.2.1.1. Confidentiality, integrity, availability, accountability, privacy and authenticity shall be provided.   
