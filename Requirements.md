@@ -67,7 +67,7 @@ This application  will enable food servers to create a profile and description o
       * 1.2.1.1.6. Search shall include sorting option according to alphabetical order.      
       * 1.2.1.1.7. Search shall be done according to name.    
       * 1.2.1.1.8. Search shall be done according to the server. 
-      * 1.2.1.1.8. Search shall be done according to the tag. 
+      * 1.2.1.1.9. Search shall be done according to the tag. 
     * 1.2.1.2. **Automatic Search**
       * 1.2.1.2.1. Search shall be done automatically according to the preferences.   
     * 1.2.1.2. **Social Interaction**
