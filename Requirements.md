@@ -1,11 +1,13 @@
 ### Summary
 	
-This project aims to serve people to learn more about what they eat in terms of micro and macro nutrients.
+This project aims to serve people to learn more about what they eat in terms of micro and macro nutrients and keep track of their consumption habits.
 
 ### Background
 
 The main purpose of this application is presenting foods with exclusive information about the ingredients considering personal preferences and reliability standards with a wide interconnection availability between consumer and provider sides. 
-This application  will enable food servers to create a profile and description of the food they serve as well as individual users being able to create a profile and interact with the servers and the other users by all means. The nutritional properties for the food served will be determined from nutritional information of the given ingredients. There will be basically two types of users: registered users and guests. Guests have access only to explore the website and do manual search whereas registered users (including servers and and regular users) have also access to follow other users, comment and tag on foods and servers, post media or any other information in their comments and automatic search etc. There will be also user-specific profiles that contains preferences, daily consumptions, history of previous meals and so on..
+This application  will enable food servers to create a profile and description of the food they serve as well as individual users being able to create a profile and interact with the servers by all means. The nutritional properties for the food served will be determined from nutritional information of the given ingredients. There will be basically two types of users: registered users and guests. Guests have access only to explore the website and do manual search whereas registered users (including servers and and regular users) have also access to make comment on and rate on foods and servers, post any other information in their comments and automatic search etc. There will be also user-specific profiles that contains preferences, daily consumptions, history of previous meals and so on..
+
+Mobil version focuses on personal assistance role more strongly so that server specific functions are not available on mobile application. For those functionalities, website is available.
 
 ### Glossary Of The Requirements
 
@@ -13,7 +15,7 @@ This application  will enable food servers to create a profile and description o
 
 **Registered User:** Servers and regular users. They have some privileges.
 
-**Server:** Restaurants, cafeterias, canteens.
+**Server:** Restaurants, cafeterias, canteens, and any place that serves food.
 
 **Regular User:** Registered users other than server.
 
@@ -21,15 +23,13 @@ This application  will enable food servers to create a profile and description o
 
 **Rating:** Restaurants are rated by taste. Servers are also rated.
 
-**Notification:** User is notified when a server of his preference is open. Servers are also notified by emails about positive and negative feedbacks the users give. 
+**Image:** Servers include images for food descriptions.
 
-**Image:** Servers include images for food descriptions and users are able to post images in comments.
+**Regular User Profile:** Each regular user has a user profile that contains personal preferences, history of consumption, preferred diets, and recommendations.
 
-**Regular User Profile:** Each regular user has a user profile that contains personal preferences, history of consumption.
+**Semantic Tag:** Used for tagging foods, searching and recommendation.
 
-**Semantic Tag:** Used for tagging foods and recommendation.
-
-**Filter:** Could be either on restaurants or foods. Restaurants could be filtered by location and labels. Foods could be filtered by ingredients, cuisine type, regimes or allergenic types. 
+**Filter:** Could be either on restaurants or foods. Foods could be filtered by ingredients, cuisine type, regimes or allergenic types. 
 
 **Sorting:** Restaurants on alphabetical ordering, popularity and ratings, foods on total calorie amount and which cuisine they belong to.
 
@@ -43,56 +43,52 @@ This application  will enable food servers to create a profile and description o
 
 **History:** Keeps track of what the regular user has consumed.
 
-**Label:** Restaurants and foods are labeled such that if a restaurant is open it has an open label and if some food is organic it has organic label.
-
-
-
-
 ###  1. User Requirements    
-* **1.1. Unregistered Users**  
+* 1.1. **Unregistered Users**  
   * 1.1.1. Guests shall be able to register to the website through mobile app or website.  
     * 1.1.1.1. Guests shall be able to register either as a user or a Server.  
     * 1.1.1.2. Guest shall provide a username, a valid email address, and a password to sign up as a user.
-    * 1.1.1.3. Guest shall provide a Server name, a valid email address, a phone number, and a password to sign up as a Server.
-  * 1.1.2. Guests  shall be able to search for foods, registered users, servers.  
+    * 1.1.1.3. Guest shall be able to become a server by creating a restaurant after registering as a user.
+  * 1.1.2. Guests  shall be able to search for foods restaurants and ingredients.  
     * 1.1.2.1. Guests shall be able to use manual search.   
 * **1.2. Registered Users**  
   * **1.2.1. Regular Users**  
-    * 1.2.1.1. **Manual Search**  
-      * 1.2.1.1.1. Search shall include filtering option for diet preferences.    
-      * 1.2.1.1.2. Search shall include filtering option for calorie and macronutrients.   
-      * 1.2.1.1.3. Search shall include filtering option for allergenic ingredients. 
-      * 1.2.1.1.4. Search shall include sorting option according to food ratings.  
-      * 1.2.1.1.5. Search shall include sorting option according to server ratings.  
-      * 1.2.1.1.6. Search shall include sorting option according to alphabetical order.      
-      * 1.2.1.1.7. Search shall be done according to name.    
-      * 1.2.1.1.8. Search shall be done according to the server. 
-      * 1.2.1.1.9. Search shall be done according to the tag. 
-    * 1.2.1.2. **Automatic Search**
-      * 1.2.1.2.1. Search shall be done automatically according to the preferences.   
-    * 1.2.1.2. **Social Interaction**
-      * 1.2.1.2.1 Users shall be able to rate on foods.  
-        * 1.2.1.2.1.1. Food taste shall be included into the rating system.   
-      * 1.2.1.2.2. Users shall be able to upload images to their comments.  
-        * 1.2.1.2.2.1. Image size shall be less than 3 MB.  
-        * 1.2.1.2.2.2. Image format shall be JPG or PNG.     
-      * 1.2.1.2.3. Users shall comment on food and server pages and see the other comments.
-      * 1.2.1.2.4. Users shall sign the food tasted by "Tasted it" button.       
-      * 1.2.1.2.5. Users shall be able to rate on servers. 
-    * 1.2.1.3. **Profile**
-      * 1.2.1.3.1. Profile of a user shall include a section about her daily calorie consumption.  
-        * 1.2.1.3.1.1. Calorie consumption shall be calculated through the macro-nutrients and micro-nutrients of the consumed foods.  
-        * 1.2.1.3.1.2. User shall be able to select a time period for her calorie consumption.
-      * 1.2.1.3.2. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
-      * 1.2.1.3.3. Profile page of signed in users shall have a section for consumption history.    
-      * 1.2.1.3.4. Users shall be able to add diets to his/her profile.     
-      * 1.2.1.3.5. The last search criterion shall be kept for the next.   
-    * 1.2.1.4. **Add Food**
-      * 1.2.1.4.1. Users shall be able to add food.   
+    * 1.2.1.1. **Simple Search**
+        * 1.2.1.1.1. Search shall be done by entering some part of food name, restaurant name, or ingredient name.
+    * 1.2.1.2. **Advanced Search**  
+      * 1.2.1.2.1. Search shall include filtering option for diet preferences.    
+      * 1.2.1.2.2. Search shall include filtering option for calorie and macronutrients.   
+      * 1.2.1.2.3. Search shall include filtering option for allergenic ingredients. 
+      * 1.2.1.2.4. Search shall include sorting option according to food ratings.  
+      * 1.2.1.2.5. Search shall include sorting option according to server ratings.  
+      * 1.2.1.2.6. Search shall include sorting option according to alphabetical order.      
+      * 1.2.1.2.7. Search shall be done according to name.    
+      * 1.2.1.2.8. Search shall be done according to the server. 
+      * 1.2.1.2.9. Search shall be done according to the tag. 
+    * 1.2.1.3. **Automatic Search**
+      * 1.2.1.3.1. Search shall be done automatically according to the preferences.   
+    
+    * 1.2.1.4. **Social Interaction**
+      * 1.2.1.4.1 Users shall be able to rate on foods.  
+        * 1.2.1.4.1.1. Food taste shall be included into the rating system.  
+      * 1.2.1.4.2. Users shall comment on food and server pages and see the other comments.
+      * 1.2.1.4.3. Users shall sign the food tasted by "Tasted it" button.       
+      * 1.2.1.4.4. Users shall be able to rate on servers. 
+    * 1.2.1.5. **Profile**
+      * 1.2.1.5.1. Profile of a user shall include a section about her daily calorie consumption.  
+        * 1.2.1.5.1.1. Calorie consumption shall be calculated through the macro-nutrients and micro-nutrients of the consumed foods.  
+        * 1.2.1.5.1.2. User shall be able to select a time period for her calorie consumption.
+      * 1.2.1.5.2. Main page of registered users shall include a section which provides recommendations based on their consumption history.  
+      * 1.2.1.5.3. Profile page of signed in users shall have a section for consumption history.    
+      * 1.2.1.5.4. Users shall be able to add diets to his/her profile. 
+    * 1.2.1.6. **Add Food**
+      * 1.2.1.6.1. Users shall be able to add food. 
+      * 1.2.1.6.2. Users shall be able to add semantic tags to classify food.  
   * **1.2.2. Servers**    
     * 1.2.2.1. Servers shall be able to add food.    
     * 1.2.2.2. Servers shall be able to add semantic tags.  
-      * 1.2.2.2.1 Servers shall add semantic tags for the food.        
+      * 1.2.2.2.1 Servers shall add semantic tags for the food.  
+         * 1.2.2.2.1.1 Informations about cuisine, allergens, or being organic can be expressed as semantic tags.
     * 1.2.2.3.  Servers shall include an image to their food descriptions.  
       * 1.2.2.3.1. Image size shall be less than 3 MB.  
       * 1.2.2.3.2. Image format shall be JPG or PNG.  
@@ -101,8 +97,13 @@ This application  will enable food servers to create a profile and description o
     * 1.2.2.6.  Restaurant page shall include list of foods.  
     * 1.2.2.7. Food page shall contain a button labeled as “Tasted it!”.  
     * 1.2.2.8. Food page shall include the ingredients. 
-      * 1.2.2.10.1. Food page shall include micronutrients and macronutrients which are calculated from the ingredients automatically.     
-      * 1.2.2.10.2. Food page shall include calorie depending on the ingredients.         
+      * 1.2.2.8.1. Food page shall include micronutrients and macronutrients which are calculated from the ingredients automatically.     
+      * 1.2.2.8.2. Food page shall include calorie depending on the ingredients.         
+    * 1.2.2.9 Food page shall include a comment section.
+    * 1.2.2.10 Food page shall include semantic tags.
+    * 1.2.2.11 Food page shall include ratings.
+    * 1.2.2.12 Food page shall include restaurant information
+    * 1.2.2.13 Server page shall include ratings
     
 ###  2. System Requirements    
 * **2.1. Functional Requirements**  
@@ -151,3 +152,4 @@ This application  will enable food servers to create a profile and description o
     * 2.2.10.1. The system shall be kept in safe and reliable functioning operation.   
   * 2.2.11. Performance   
     * 2.2.11.1. The maximum response time shall be 5 seconds for all tasks excluding problems regarding users such as network problems etc..
+
