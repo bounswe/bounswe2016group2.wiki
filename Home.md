@@ -30,7 +30,7 @@ You can find the description of the project through [here](https://github.com/bo
 * [Use Cases](https://github.com/bounswe/bounswe2016group2/wiki/Use-Cases)
 * [Peer Reviews](https://github.com/bounswe/bounswe2016group2/wiki/Peer-Reviews)
 * [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups) (Last Update: 13.10.16)
-* [Test Plan](https://github.com/bounswe/bounswe2016group2/wiki/Test-Plan) (Last Update: 16.11.16)
+* [Test Plan](https://github.com/bounswe/bounswe2016group2/wiki/Test-Plan) (Last Update: 22.12.16)
 * [Test Web Project](https://github.com/bounswe/bounswe2016group2/wiki/Test-Web-Project)
 
 ## Meeting Notes
