@@ -13,6 +13,7 @@ You can find the description of the project through [here](https://github.com/bo
 ## Project Materials
 
 * [Project Description](https://github.com/bounswe/bounswe2016group2/wiki/Project-Description)
+* [Project Video](https://github.com/bounswe/bounswe2016group2/wiki/Project-Video)
 * [Themes/Features](https://github.com/bounswe/bounswe2016group2/wiki/Themes,-Features)
 * [User Stories & Acceptance Criteria](https://github.com/bounswe/bounswe2016group2/wiki/User-Stories-&-Acceptance-Criteria)
 * [Personas](https://github.com/bounswe/bounswe2016group2/wiki/Personas)
