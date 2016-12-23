@@ -31,6 +31,7 @@ You can find the description of the project through [here](https://github.com/bo
 * [Peer Reviews](https://github.com/bounswe/bounswe2016group2/wiki/Peer-Reviews)
 * [Mockups](https://github.com/bounswe/bounswe2016group2/wiki/Mockups) (Last Update: 13.10.16)
 * [Test Plan](https://github.com/bounswe/bounswe2016group2/wiki/Test-Plan) (Last Update: 22.12.16)
+* [User Tests](https://github.com/bounswe/bounswe2016group2/wiki/User-Tests) 
 * [Test Web Project](https://github.com/bounswe/bounswe2016group2/wiki/Test-Web-Project)
 
 ## Meeting Notes
